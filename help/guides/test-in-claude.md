@@ -23,7 +23,7 @@ ht-degree: 0%
 
 リモート MCPを使用したカスタムコネクタは、無料、Pro、Max、Ultra、Team、Enterprise プランで利用できます。 無料アカウントは、1つのカスタムコネクタをサポートしています。 グループ版およびエンタープライズ版では、メンバーが接続する前に、承認済みの所有者が組織のコネクタを追加します。 エンタープライズカスタムの役割は、その権限を付与することもできます。
 
-**新しいClaude エクスペリエンス ](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude)を利用するには、** Pro、Max、Ultra、Team、またはEnterprise **が必要です。無料では利用できません。**[
+**新しいClaude エクスペリエンス [&#128279;](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude)を利用するには、** Pro、Max、Ultra、Team、またはEnterprise **が必要です。無料では利用できません。**
 
 プランと組織のコントロールについては、[Claudeの現在のカスタムコネクタの手順](https://claude.com/docs/connectors/custom/add-unlisted)を参照してください。 リモート MCP エンドポイントは、ローカルブラウザーだけでなく、Claudeのインフラストラクチャからアクセスできる必要があります。
 
@@ -37,7 +37,7 @@ ht-degree: 0%
 
 ## カスタムコネクタの追加
 
-1. [ カスタマイズ/コネクタ ](https://claude.ai/customize/connectors)を開きます。 組織全体のコネクタの場合、代わりに承認済み所有者が[組織設定> コネクタ ](https://claude.ai/admin-settings/connectors)を開きます。
+1. [&#x200B; カスタマイズ/コネクタ &#x200B;](https://claude.ai/customize/connectors)を開きます。 組織全体のコネクタの場合、代わりに承認済み所有者が[組織設定> コネクタ &#x200B;](https://claude.ai/admin-settings/connectors)を開きます。
 2. 組織フローの「**[!UICONTROL カスタムコネクタを追加]**」または「**[!UICONTROL 追加]** > **[!UICONTROL カスタム]** > **[!UICONTROL Web]**」を選択します。
 3. 必要に応じてコネクタ名を入力し、HTTPS MCP サーバーの完全なURLを貼り付けます。
 4. ダイアログに複数の手順がある場合は、**[!UICONTROL 続行]**&#x200B;を選択して、検出された認証設定を確認します。
@@ -74,11 +74,11 @@ ht-degree: 0%
 
 混合認証の場合は、まずログインせずに公開アクションを呼び出します。 次に、保護されたアクションを呼び出し、サインインプロンプトを完了し、後で同じリクエストが成功することを確認します。 欠落している権限や無効な入力もテストします。
 
-**[!UICONTROL ChatGPT Extensions]**&#x200B;で&#x200B;**Global**&#x200B;のエントリポイントを設定した場合は、アプリ接続後に&#x200B;**[!UICONTROL Artifacts]**&#x200B;から直接開くかどうかもテストします。 Claudeは、グローバルなエントリーポイントに対してのみ、同じ`openai/` メタデータを認識します。 [entrypointの設定とテスト ](/help/guides/chatgpt-extensions.md#test-global-thread)を参照してください。
+**[!UICONTROL ChatGPT Extensions]**&#x200B;で&#x200B;**Global**&#x200B;のエントリポイントを設定した場合は、アプリ接続後に&#x200B;**[!UICONTROL Artifacts]**&#x200B;から直接開くかどうかもテストします。 Claudeは、グローバルなエントリーポイントに対してのみ、同じ`openai/` メタデータを認識します。 [entrypointの設定とテスト &#x200B;](/help/guides/chatgpt-extensions.md#test-global-thread)を参照してください。
 
 アプリを変更した後、影響を受けるテストを再デプロイして繰り返します。 コネクタの保存された認証設定を変更する必要がある場合は、[!DNL Claude]でコネクタを削除して再度追加する必要がある場合があります。
 
 ## 次の手順
 
-- [生成されたウィジェットをカスタマイズ ](/help/guides/widgets.md)。
+- [生成されたウィジェットをカスタマイズ &#x200B;](/help/guides/widgets.md)。
 - [最初からアクションを作成](/help/guides/create-action.md)。
