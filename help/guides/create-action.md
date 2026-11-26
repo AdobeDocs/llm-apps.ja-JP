@@ -1,9 +1,9 @@
 ---
 title: アクションをゼロから作成
-description: アクションメタデータを定義し、そのハンドラーを実装し、EDS ウィジェットを接続してテストし、Adobe LLM アプリを使用してデプロイします。
-source-git-commit: 0276ae4e4627e49157911ad579a42c0e77045eee
+description: Adobe LLM アプリでアクションを定義し、AI コーディングアシスタントまたは手作業でハンドラーとEDS ウィジェットを構築し、テストしてデプロイします。
+source-git-commit: a01299ed1498ad865a87dffed1d956e049a76586
 workflow-type: tm+mt
-source-wordcount: '1582'
+source-wordcount: '2431'
 ht-degree: 0%
 ---
 
@@ -17,21 +17,102 @@ ht-degree: 0%
 >
 >このガイドでは、Adobe Edge Delivery Services （EDS）に関する基本的な知識を前提としています。 EDSを初めて使用する場合は、最初に[EDS開発者チュートリアル &#x200B;](https://www.aem.live/developer/tutorial)および[&#x200B; ブロックの探索](https://www.aem.live/docs/exploring-blocks)を読んで、ウィジェットを接続する前に、ブロック、`decorate`関数、EDS プロジェクト構造などの基本を学びます。
 
-プラットフォームが作成しなかった機能を追加します。 [!DNL LLM Apps]でアクションを定義し、リンクされたリポジトリにそのハンドラーを書き込み、必要に応じてウィジェットを追加します。
+プラットフォームが作成しなかった機能を追加します。 [!DNL LLM Apps]でアクションを定義してから、そのハンドラーを構築し、アクションが視覚的な結果を示す場合は、そのウィジェットを作成します。
 
-**このガイドでは、** アクションを定義し、そのハンドラーを実装し、オプションのウィジェットを接続する方法について説明します。 アクションをローカルにテストし、アプリをデプロイし、サポートされているLLM プラットフォームでアクションを試します。
+**このガイドでは、** AI コーディング アシスタントを使用して、ハンドラーとウィジェットを作成およびチェックする新しいアクションを構築する方法について説明します。 以降の節では、レビュー用または手作業でアクションを構築するための各部分について詳しく説明します。
 
-最初のアプリの場合は、[&#x200B; インフラストラクチャの設定](/help/guides/create-app.md)から開始し、[&#x200B; アクションの作成](/help/guides/creating-actions.md)を行います。 アクションの作成ガイドでは、web サイトからの自動生成と手動での作成について説明します。
+最初のアプリの場合は、[&#x200B; アプリを作成](/help/guides/create-app.md)してから[&#x200B; アクションを作成](/help/guides/creating-actions.md)します。 アクションの作成ガイドでは、web サイトからの自動生成と手動での作成について説明します。
 
 ## 始める前に
 
 次のものが必要です。
 
-- 既存のLLM アプリ。
-- リンクされたハンドラーリポジトリ。
-- 依存関係がインストールされたリポジトリのローカルクローン。
-- アクションがウィジェットを表示する場合のEDS プロジェクト。
-- 生産結果を取得するための明確なAPIまたはデータソース。
+- LLM アプリ。
+- アプリのハンドラーとEDS リポジトリへのアクセス。 Playground アプリの場合、[自分を共同作業者として招待](/help/guides/create-app.md#playground-repository-access)。
+
+## アクションの組み合わせ
+
+アクションには、それぞれ異なる場所にある最大4つの部分があります。
+
+| パート | どこに住んでいるか | 動作 |
+|---|---|---|
+| アクションメタデータ | [!DNL LLM Apps] UI | 名前、コード識別子、説明、入力パラメーター、ウィジェット設定。 LLM プラットフォームは、説明を使用して、アクションを呼び出すタイミングを決定します。 |
+| ハンドラー | ハンドラーリポジトリ、`actions/<code-identifier>/index.js` | LLM プラットフォームがアクションを呼び出したときに実行されます。 `content`のテキストと`structuredContent`のウィジェットのデータを返します。 |
+| ウィジェットブロック | EDS リポジトリ、`blocks/<code-identifier>/` | ハンドラーの`structuredContent`をLLM プラットフォーム内でレンダリングします。 |
+| ウィジェットページ | EDS コンテンツ、公開済み | ブロックを含むページ。 このURLは、アクションの&#x200B;**[!UICONTROL ウィジェット URL]**&#x200B;です。 |
+
+ユーザーのプロンプトがアクションと一致すると、LLM プラットフォームはハンドラーを呼び出します。 次に、ウィジェットページを読み込み、ハンドラーの結果をブロックに渡します。 テキストのみのアクションには、メタデータとハンドラーのみが必要です。
+
+## AI コーディングアシスタントでアクションを構築 {#build-with-ai}
+
+各ハンドラーリポジトリーには、`.claude/skills/`にエージェントスキル `llm-apps-action-author`が含まれています。 エージェントスキルとは、AI コーディングアシスタントが一致するタスクに対して読み込む、一連の指示とスクリプトのことです。 アクションのコード識別子と入力パラメーターを指定すると、スキルはアシスタントに次の操作を行うように指示します。
+
+- ハンドラー、そのテスト、および入力の例を記述します。
+- EDS ウィジェット ブロックを書き込み、ハンドラーが返すデータを正確に読み取るようにします。
+- テスト、プリント、ハンドラーとブロックの間の契約チェックを実行します。
+- [!DNL LLM Apps]の残りの手順と、URLを入力したEDS コンテンツについて説明します。
+
+アシスタントを使用してアクションを作成するには：
+
+1. [&#x200B; アクションメタデータの作成](#create-the-action-metadata)の説明に従って、[!DNL LLM Apps]でアクションを作成します。 **[!UICONTROL コード識別子]**&#x200B;と入力パラメーターに注意してください。 アクションの説明の方法がわからない場合は、保存する前にアシスタントに説明を依頼してください。
+1. ハンドラーリポジトリーとEDS リポジトリーを同じ親フォルダーにクローンします。
+
+   ```text
+   my-app/        ← handler repository
+   my-app-eds/    ← EDS repository
+   ```
+
+   スキルは、`-eds`接尾辞を持つハンドラーリポジトリのような名前のEDS リポジトリを見つけます。 それ以外の場合は、プロンプトにEDS リポジトリパスを含めます。
+
+1. AI コーディングアシスタントでハンドラーリポジトリを開きます。 アシスタントが`.claude/skills/`からスキルを自動的に読み込まない場合は、「`.claude/skills/llm-apps-action-author/SKILL.md`を読んでフォローする」でプロンプトを開始します。
+1. コード識別子、入力パラメーター、アクションにウィジェットがあるかどうか、およびアクションの動作を示すプロンプトを入力します。 以下の例を参照してください。
+1. 変更点と概要を確認します。 次に、両方のリポジトリをプッシュし、[&#x200B; ウィジェットページを公開し](#publish-the-widget-page)、ウィジェット URLを設定し、[&#x200B; デプロイとテスト &#x200B;](#deploy-and-test)の手順を実行します。
+
+### プロンプト例
+
+APIを呼び出すウィジェットを使用したアクション：
+
+```text
+I created the action search-products in LLM Apps. Its parameters are category
+(string, optional) and query (string, optional). Implement the handler: call the
+product API whose origin is in the PRODUCT_API_ORIGIN app variable and return the
+matching products. Create its EDS widget block in ../my-app-eds that shows the
+products as cards.
+```
+
+プレースホルダーアクションを使用して、最初にエンドツーエンドのフローを試します。
+
+```text
+I created the action savings-calculator with no parameters. Write a placeholder
+handler and a static EDS widget block for it.
+```
+
+テキストのみのアクション：
+
+```text
+Implement the text-only action order-status. It takes order_id (string, required)
+and returns the order status as text. It has no widget.
+```
+
+まだ存在しないアクション：
+
+```text
+I want an action that compares two products side by side. Walk me through creating
+it in LLM Apps, help me write its description, then implement it.
+```
+
+既存のアクションに変更：
+
+```text
+I added the parameter max_results (integer, optional) to search-products in
+LLM Apps. Update the handler, tests, and widget block.
+```
+
+>[!IMPORTANT]
+>
+>任意の貢献度を確認するように、生成されたコードを結合する前に確認します。 アシスタントは、動作し、テストされた出発点を作成します。APIのエラー処理や最終的なウィジェット設計などの実稼動動作は、お客様の責任です。
+
+このガイドの残りの部分では、各ステップについて詳しく説明します。 アシスタントの作業を確認したり、手作業でアクションを構築したりするのに使用します。
 
 ## アクションの計画
 
@@ -60,7 +141,7 @@ Widget: product cards
 
 関連するタスクと異なるタスクの区別。 タスクの情報、リスク、確認要件が異なるため、製品検索と製品購入では個別のアクションを使用します。
 
-## アクションメタデータの作成
+## アクションメタデータの作成 {#create-the-action-metadata}
 
 アプリを開いて&#x200B;**[!UICONTROL アクション]**&#x200B;を選択し、**[!UICONTROL アクションの作成]**&#x200B;を選択します。
 
@@ -190,7 +271,7 @@ https://main--<repo>--<owner>.aem.live/<widget-page>
 
 ![新しいアクションの作成 – リソース、接続、フレーム、リダイレクト、およびベース URI ドメイン リストを使用したCSP設定](/help/assets/guide-create-action/widget-csp.png)
 
-EDS プロジェクトまたはウィジェットページがまだ存在しない場合は、[自分のEDS プロジェクトを作成](/help/guides/bring-your-own-eds.md)し、アクションに戻ります。
+ウィジェットページがまだ存在しない場合は、今のところテンプレート URLを空のままにします。 ウィジェットページ [&#128279;](#publish-the-widget-page)を公開した後に完成させます。
 
 ## アクションを保存
 
@@ -388,21 +469,110 @@ MCP インスペクターまたは`curl`を使用して、次を行います。
 3. `content`と`structuredContent`を確認します。
 4. 無効なリクエストと空のリクエストをテストします。
 
-## ウィジェットの接続とテスト
+## ウィジェットブロックの作成 {#build-the-widget-block}
 
-アクションにウィジェットがある場合：
+テキストのみのアクションの場合は、このセクションをスキップします。
 
-1. ウィジェットにハンドラーの`structuredContent`を読み取らせます。
-2. `textContent`などの安全なDOM APIを使用して、外部値をレンダリングします。
-3. 読み込み、空、エラーの状態を追加します。
-4. EDS ページをローカルでプレビューします。
-5. CSP、CORS、およびウィジェットのURLを確認します。
+ウィジェットは、EDS リポジトリ内のEdge Delivery Services ブロックです。 アクションのコード識別子の後にブロックフォルダーに名前を付けます。
 
-「[独自のEDS プロジェクトを作成する](/help/guides/bring-your-own-eds.md)」を参照してください。
+```text
+blocks/
+└── search-products/
+    ├── search-products.js
+    └── search-products.css
+```
 
-## デプロイとテスト
+ウィジェットページでは、ブロックがこの名前で読み込まれるため、名前は正確に一致する必要があります。
 
-1. ハンドラーとウィジェットの変更をコミットしてプッシュします。
+ブロックは、標準のEDS `decorate`関数を書き出します。 LLM プラットフォームでは、ウィジェットスクリプト `aem-embed.js`が2番目の引数としてブリッジを渡し、ブロックは`bridge.toolResult`からハンドラーの結果を読み取ります。
+
+```javascript
+// Sample data with the same shape as the handler's structuredContent.
+const PREVIEW_RESULT = {
+  products: [{ id: 'P-100', name: 'Product A', price: '$20' }],
+  total: 1
+};
+
+function render(block, data, isError) {
+  const products = Array.isArray(data?.products) ? data.products : [];
+  if (isError || products.length === 0) {
+    const message = document.createElement('p');
+    message.textContent = isError ? 'Product search is unavailable.' : 'No matching products were found.';
+    block.replaceChildren(message);
+    return;
+  }
+  const list = document.createElement('ul');
+  products.forEach((product) => {
+    const item = document.createElement('li');
+    item.textContent = `${product.name} – ${product.price}`;
+    list.append(item);
+  });
+  block.replaceChildren(list);
+}
+
+export default async function decorate(block, bridge) {
+  const live = bridge?.isConnected && bridge.hostContext?.preview !== true;
+  if (!live) {
+    render(block, PREVIEW_RESULT, false);
+    return;
+  }
+  const result = await bridge.toolResult;
+  render(block, result?.structuredContent, result?.isError);
+  bridge.autoResize(block);
+}
+```
+
+次のルールに従います。
+
+- ハンドラーが`structuredContent`で返すのと同じプロパティ名を読み取ります。 ここで、ハンドラーは`products`と`total`を返します。
+- ハンドラーの実際の結果と同じ形状の`PREVIEW_RESULT`を維持します。 LLM プラットフォームが接続されていない場合、プレビューに表示されます。
+- ブリッジを使用する前に`bridge?.isConnected`を確認してください。 直接EDS ページビューには接続されたブリッジがなく、`toolResult`は1つがないと解決されません。
+- 空白のウィジェットではなく、空とエラーの状態を表示します。
+- `textContent`などの安全なDOM APIを使用して、外部値をレンダリングします。 外部データをHTMLに連結しないでください。
+- ブロックのCSSをブロック クラス （例：`.search-products`）にスコープします。
+
+ブロックとそのサンプルデータをプレビューするには、EDS リポジトリでローカル EDS サーバーを起動します。
+
+```bash
+npx -y @adobe/aem-cli up
+```
+
+次に、`http://localhost:3000/tools/widget-preview.html?block=search-products` を開きます。 生成されたEDS プロジェクトには、このプレビューページが含まれており、コンテンツページは必要ありません。
+
+ホストスタイル、フォローアップメッセージ、別のアクションの呼び出しなど、完全なブリッジ APIについては、[生成されたウィジェットのカスタマイズ &#x200B;](/help/guides/widgets.md)を参照してください。
+
+## ウィジェットページの公開 {#publish-the-widget-page}
+
+テキストのみのアクションの場合は、このセクションをスキップします。
+
+1. ブロックをコミットしてEDS リポジトリにプッシュします。 `main` ブランチにマージすると、ブロックコードが公開されます。
+1. EDS コンテンツソースで、ウィジェットのページを作成します。 生成されたアクションは、パス `/eds-widgets/<code-identifier>-demo`を使用します（例：`/eds-widgets/search-products-demo`）。
+1. ページにテーブルを1つ追加します。 その単一のヘッダーセルは、コード識別子であるブロック名です。
+
+   | search-products |
+   |---|
+   |   |
+
+1. ページのプレビューと公開：
+1. ページ URLに`.plain.html`を追加すると、ページが返され、`search-products` ブロックが含まれていることを確認します。
+
+次に、[!DNL LLM Apps]でアクションを開き、**[!UICONTROL LLM ウィジェットの詳細]**&#x200B;を選択します。 **[!UICONTROL テンプレート URL]**&#x200B;の下に、次のように入力します。
+
+```text
+Script URL:
+https://main--<repo>--<owner>.aem.page/scripts/aem-embed.js
+
+Widget URL:
+https://main--<repo>--<owner>.aem.page/eds-widgets/search-products-demo
+```
+
+EDS サイトがページを提供するオリジンを使用します。 EDS サイト名は、GitHub リポジトリおよび所有者の名前とは異なる場合があります。 そのオリジンを&#x200B;**[!UICONTROL CSP設定]**&#x200B;接続ドメインとリソースドメイン、およびウィジェットが読み込まれるその他のオリジンに追加します。 **[!UICONTROL 変更を保存]**&#x200B;を選択します。
+
+保存されたウィジェット設定は、次のデプロイメントで有効になります。
+
+## デプロイとテスト {#deploy-and-test}
+
+1. ハンドラーの変更を確定してプッシュします。 ウィジェットアクションの場合、ブロックが結合され、ウィジェットページが公開されていることを確認します。
 2. [&#x200B; アプリを](/help/guides/deploy-your-app.md) ステージにデプロイします。
 3. [ChatGPT](/help/guides/test-in-chatgpt.md)または[Claude](/help/guides/test-in-claude.md)でアプリをテストします。
 4. アクションと、そのアクションを呼び出さない無関係なプロンプトに一致するプロンプトを使用して、アクションの選択を確認します。

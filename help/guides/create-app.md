@@ -1,9 +1,9 @@
 ---
 title: アプリを作成
 description: Web サイトから、または独自のリポジトリをCloud Managerに追加して、PlaygroundでAdobe LLM アプリを作成します。
-source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
+source-git-commit: cb0a377f77718998dbadf839cbc8337fc81f6f75
 workflow-type: tm+mt
-source-wordcount: '2462'
+source-wordcount: '2451'
 ht-degree: 1%
 ---
 
@@ -29,7 +29,6 @@ LLM アプリには、アクションハンドラーとウィジェット用の2
 | 提供する | アプリ名、web サイトのURL、AEMプログラム、データリージョン。 | 2つのリポジトリが[!DNL Cloud Manager]に追加され、アプリ名とデータ領域が追加されました。 |
 | リポジトリ | Adobeが作成し、[!DNL GitHub]にホストします。 共同作業者を招待することができます。 | [!DNL GitHub]、[!DNL GitHub Enterprise]、[!DNL GitLab]、[!DNL Bitbucket]または[!DNL Azure DevOps]にリポジトリを作成しました。 |
 | アクション | Adobeは、web サイトを分析し、アクションを生成してレビューし、通常30 ～ 40分で自動的にステージングにアプリをデプロイします。 | アプリページからアクションの生成を開始するか、自分でアクションを作成してからレビューしてデプロイします。 |
-| 次の手順 | [&#x200B; テストリンクを使用してアプリ &#x200B;](#use-the-playground)をテストします。 | [&#x200B; アクションを作成](/help/guides/creating-actions.md)。 |
 
 UIは、Playgroundをサンドボックス環境として説明します。実稼動web サイト、アプリケーション、および既存の設定は変更されません。 Playground アプリを自分のリポジトリに移行することは、まだ利用できません。 [自分のリポジトリへの移動](#move-to-your-own-repositories)を参照してください。
 
