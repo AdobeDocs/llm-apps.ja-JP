@@ -1,9 +1,9 @@
 ---
 title: 既存アプリのアップグレード
 description: Adobe AnalyticsまたはCustomer Journey Analyticsを有効にする前に、古いAdobe LLM アプリのランタイムとEDS SDKを更新します。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
-source-wordcount: '803'
+source-wordcount: '806'
 ht-degree: 0%
 ---
 
@@ -19,7 +19,7 @@ ht-degree: 0%
 
 ## 始める前に {#before-you-begin}
 
-ハンドラーリポジトリーにアクセスする必要があります。また、EDS ウィジェットを持つアプリの場合は、アプリにリンクされたEDS リポジトリーにアクセスする必要があります。 アプリで[!DNL LLM Apps]管理インフラストラクチャを使用している場合は、更新を行う前にコードへのアクセスをリクエストしてください。 [管理対象インフラストラクチャ  [!DNL LLM Apps] の使用](/help/guides/create-app.md#adobe-managed-infrastructure)を参照してください。
+ハンドラーリポジトリーにアクセスする必要があります。また、EDS ウィジェットを持つアプリの場合は、アプリにリンクされたEDS リポジトリーにアクセスする必要があります。 Playground アプリの場合、更新を行う前に[自分を共同作業者](/help/guides/create-app.md#playground-repository-access)として招待します。 [Playground リポジトリでの作業](/help/guides/create-app.md#playground-repository-access)を参照してください。
 
 別のアプリを作成する必要はありません。 サポートされているバージョン以下のコンポーネントのみを更新します。 [analyticsの設定要件](/help/guides/analytics-setup.md#setup-checklist)を満たす既存のAdobe設定を再利用できます。
 
@@ -80,7 +80,7 @@ npmを通じてSDKを管理するプロジェクトの場合：
 
    0.1.13以降を使用します。 プロジェクトで既に使用している場合は、後でサポートされるバージョンを保持します。
 
-1. インストールによって、提供されたSDK ディストリビューションが更新されたことを確認します。 インストールフックは、コピーされたSDK スクリプトを上書きするので、コミットする前にローカルのカスタマイズを確認してください。 依存関係の宣言のみを更新しても、EDSが提供するスクリプトは更新されません。 [LLM アプリ SDKのインストール &#x200B;](/help/guides/bring-your-own-eds.md#install-the-llm-apps-sdk)を参照してください。
+1. インストールによって、提供されたSDK ディストリビューションが更新されたことを確認します。 インストールフックは、コピーされたSDK スクリプトを上書きするので、コミットする前にローカルのカスタマイズを確認してください。 依存関係の宣言のみを更新しても、EDSが提供するスクリプトは更新されません。 [LLM アプリ SDKのインストール ](/help/guides/bring-your-own-eds.md#install-the-llm-apps-sdk)を参照してください。
 1. EDS リポジトリのチェック （例：`npm run lint`）を実行し、既存のウィジェットがまだレンダリングおよび応答を返していることを確認します。
 1. 更新されたSDK ディストリビューションを、依存関係およびロックファイルの更新と共にコミットします。 EDSは、インストールされたnpm パッケージではなく、コピーされたスクリプトを直接提供します。
 
@@ -90,6 +90,6 @@ npmを通じてSDKを管理するプロジェクトの場合：
 
 [Adobe AnalyticsとCustomer Journey Analyticsの設定](/help/guides/analytics-setup.md)に戻ります。 すべてのアプリケーションでAnalyticsとデプロイを有効にしてイベントを収集する必要があります。ランタイムまたはSDKのみをアップグレードしても、収集は有効になりません。
 
-Analytics設定を保存したら、実稼動環境にデプロイする前に、ステージにデプロイし、新しいアクションコールおよびウィジェットとインタラクションのイベントを[&#128279;](/help/guides/analytics-setup.md#verify)検証します。 アクションとウィジェットが引き続き機能し、単一のリンク選択が1つのウィジェットとインタラクションイベントを生成することを確認します。
+Analytics設定を保存したら、実稼動環境にデプロイする前に、ステージにデプロイし、新しいアクションコールおよびウィジェットとインタラクションのイベントを](/help/guides/analytics-setup.md#verify)検証します。 [アクションとウィジェットが引き続き機能し、単一のリンク選択が1つのウィジェットとインタラクションイベントを生成することを確認します。
 
 Analyticsは、分析対応デプロイメントの後に新しいインタラクションの収集を開始します。 アップグレードでは、収集が有効になる前に発生したインタラクションは再構築されません。
