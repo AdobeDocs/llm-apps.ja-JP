@@ -1,9 +1,9 @@
 ---
 title: ローカルハンドラーの開発とテスト
 description: Adobe LLM アプリのプロジェクト構造、ローカルサーバーコマンド、MCP テスト、単体テストを処理します。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '680'
 ht-degree: 0%
 ---
 
@@ -21,7 +21,7 @@ ht-degree: 0%
 - npm:
 - リンクされたハンドラーリポジトリのローカルクローン。
 
-[!DNL LLM Apps]管理対象インフラストラクチャの場合は、この参照に従う前にリポジトリへのアクセスをリクエストしてください。 ローカルハンドラーの実行にはAdobeの資格情報は必要ありませんが、保護されたアップストリームサービスには、独自の承認済みアクセスが必要です。
+Playground アプリの場合は、この参照に従う前に[自分を共同作業者](/help/guides/create-app.md#playground-repository-access)として招待します。 ローカルハンドラーの実行にはAdobeの資格情報は必要ありませんが、保護されたアップストリームサービスには、独自の承認済みアクセスが必要です。
 
 ## プロジェクト構造
 

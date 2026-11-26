@@ -1,9 +1,9 @@
 ---
 title: 生成されたアクションハンドラーのカスタマイズ
 description: Adobe LLM Apps ハンドラーコントラクトを理解し、生成されたサンプルデータを置き換え、ハンドラー出力をウィジェットに合わせます。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
-source-wordcount: '895'
+source-wordcount: '897'
 ht-degree: 0%
 ---
 
@@ -19,7 +19,7 @@ ht-degree: 0%
 
 ## 生成されたハンドラーの検索
 
-[&#x200B; インフラストラクチャのセットアップ &#x200B;](/help/guides/create-app.md)中に接続されたハンドラーリポジトリを開きます。 [!DNL LLM Apps]管理インフラストラクチャを使用している場合は、続行する前にコード アクセスを要求してください。
+[&#x200B; アプリの作成時に接続されたハンドラーリポジトリを開きます](/help/guides/create-app.md)。 Playground アプリの場合は、まず[自分を共同作業者](/help/guides/create-app.md#playground-repository-access)として招待します。
 
 ```text
 actions/

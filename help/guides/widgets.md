@@ -1,9 +1,9 @@
 ---
 title: 生成されたEDS ウィジェットのカスタマイズ
 description: Adobe LLM アプリによって自動的に作成されるEdge Delivery Services ウィジェットについて理解し、カスタマイズします。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
-source-wordcount: '1163'
+source-wordcount: '1165'
 ht-degree: 0%
 ---
 
@@ -25,7 +25,7 @@ ht-degree: 0%
 
 ## 生成されたウィジェットの検索
 
-[&#x200B; インフラストラクチャのセットアップ &#x200B;](/help/guides/create-app.md)中に接続されたEDS リポジトリを開きます。 [!DNL LLM Apps]管理インフラストラクチャを使用している場合は、続行する前にコード アクセスを要求してください。 生成された各ウィジェットはEDS ブロックです。
+アプリを[作成したときに接続されたEDS リポジトリを開きます](/help/guides/create-app.md)。 Playground アプリの場合は、まず[自分を共同作業者](/help/guides/create-app.md#playground-repository-access)として招待します。 生成された各ウィジェットはEDS ブロックです。
 
 ```text
 blocks/

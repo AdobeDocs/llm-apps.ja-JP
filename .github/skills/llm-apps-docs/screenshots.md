@@ -1,7 +1,7 @@
 ---
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1179'
 ht-degree: 0%
 ---
 # エージェント駆動型スクリーンショット手順
@@ -68,7 +68,7 @@ iframe内のアプリ。固定フレームインデックスを想定しない�
 
 新しいリソースが必要な場合は、ターゲット組織、web サイト，
 インフラストラクチャオプション、AEM プログラム、およびフィクチャ名を作成する前に作成します。 の
-LLM アプリ管理インフラストラクチャでは、プラットフォームでリポジトリを作成できます。 の場合
+Playground アプリで、プラットフォームがリポジトリを作成します。 の場合
 own-repository パスを使用する場合は、2つの空のリポジトリを使用し、事前に承認を取得します
 検証によって初期化されます。
 

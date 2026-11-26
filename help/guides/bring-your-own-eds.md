@@ -2,9 +2,9 @@
 title: 独自のEdge Delivery Services プロジェクトを持ち込む
 description: 既存のAdobe Edge Delivery Services プロジェクトをAdobe LLM Apps アクションに接続します。
 hidefromtoc: true
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
-source-wordcount: '900'
+source-wordcount: '901'
 ht-degree: 2%
 ---
 
@@ -14,7 +14,7 @@ ht-degree: 2%
 >
 >LLM Appsは、AEM Sites Cloud Serviceのすべてのユーザーが独自のアプリケーションを開発および管理できます。 メーター設定が開始されると、各アプリ呼び出しは、お客様のAEM Sites コンテンツリクエストにカウントされます。 Adobeは、計量が有効になる前に、計量レートと開始日を発表します。
 
-このガイドを使用して、互換性のある既存のEdge Delivery Services（EDS）プロジェクトを接続したり、自分で作成したアクションにウィジェットを追加したりします。 既存のプロジェクトはオプションです。 独自のインフラストラクチャを設定する場合、デフォルトのパスは、[&#x200B; インフラストラクチャのセットアップ &#x200B;](/help/guides/create-app.md)中にプラットフォームが初期化する2つの空のリポジトリから始まります。
+このガイドを使用して、互換性のある既存のEdge Delivery Services（EDS）プロジェクトを接続したり、自分で作成したアクションにウィジェットを追加したりします。 既存のプロジェクトはオプションです。 独自のリポジトリを使用する場合、デフォルトのパスは、[&#x200B; アプリを作成するときにプラットフォームが初期化する2つの空のリポジトリから始まります](/help/guides/create-app.md#your-own-repositories)。
 
 プラットフォームが自動的にウィジェットを作成した場合は、代わりに[生成されたウィジェットをカスタマイズ &#x200B;](/help/guides/widgets.md)します。 生成されたプロジェクトには、ここに記載されているSDK ファイル、ブロック、コンテンツ、およびアクション設定が既に含まれています。
 

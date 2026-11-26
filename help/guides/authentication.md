@@ -1,9 +1,9 @@
 ---
 title: 独自のID プロバイダーでエンドユーザーを認証する
 description: Adobe LLM アプリのエンドユーザー認証を有効にすると、サポートされているLLM プラットフォームが、保護されたアクションを呼び出す前にID プロバイダーでユーザーをサインインします。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
-source-wordcount: '2150'
+source-wordcount: '2151'
 ht-degree: 0%
 ---
 
@@ -19,7 +19,7 @@ ht-degree: 0%
 
 **このガイドでは、** ID プロバイダーを接続し、ログインが必要なアクションを選択する方法について説明します。 ハンドラーで検証済みのIDを使用して、アプリをデプロイし、サインインと保護されたアクションをテストします。
 
-認証の設定は高度なタスクです。 [&#x200B; インフラストラクチャの設定](/help/guides/create-app.md)、[&#x200B; アクションの作成](/help/guides/creating-actions.md)、[&#x200B; アプリのデプロイ &#x200B;](/help/guides/deploy-your-app.md)を最初に実行します。
+認証の設定は高度なタスクです。 [&#x200B; アプリを作成](/help/guides/create-app.md)、[&#x200B; アクションを作成](/help/guides/creating-actions.md)、[&#x200B; アプリを最初にデプロイ &#x200B;](/help/guides/deploy-your-app.md)します。
 
 ## 仕組み
 

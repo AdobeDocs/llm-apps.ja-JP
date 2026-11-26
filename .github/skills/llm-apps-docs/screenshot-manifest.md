@@ -1,7 +1,7 @@
 ---
-source-git-commit: 0276ae4e4627e49157911ad579a42c0e77045eee
+source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
-source-wordcount: '2314'
+source-wordcount: '2435'
 ht-degree: 1%
 ---
 # スクリーンショットマニフェスト
@@ -15,7 +15,7 @@ ht-degree: 1%
 `help/assets/`未満のPNGをサニタイズしました。 以下のファイル名は安定した状態に保ちます
 画像の更新：
 
-## 基盤の設定
+## アプリを作成
 
 記事：`/help/guides/create-app.md`
 
@@ -23,15 +23,24 @@ ht-degree: 1%
 
 | ファイル名 | 状態と便利なコンテキスト | 代替テキストの提案 |
 |---|---|---|
-| `setup-choice.png` | **操作を開始しましょう**、**自分のCloud Manager セットアップを使用する**、自分のリポジトリに対するコールアウト オプション | LLM アプリを作成する – 「Let us handle it and Use my Cloud Manager setup」で始めます |
-| `action-repository.png` | Cloud Manager プログラムとリポジトリが選択されました。**リポジトリが検証されました** | アクションインフラストラクチャの設定 – Cloud Manager プログラムとリポジトリが選択されました |
-| `widget-source.png` | **ウィジェットリポジトリを手動で選択**&#x200B;するウィジェットソース（Cloud Manager EDSは近日リリース予定） | ウィジェットインフラストラクチャの設定 – ウィジェットソース |
+| `create-options.png` | **LLM アプリを作成**&#x200B;および&#x200B;**遊び場**&#x200B;とそのキャプションを使用したウェルカムページヘッダー。マスクされた挨拶、両方のボタンのコールアウト | ウェルカムページ - LLM アプリを作成し、Playgroundで試す |
+| `playground-app-details.png` | 遊び場&#x200B;**アプリの詳細** ダイアログ：フィクスチャ名、公開Web サイト、**Web サイトに到達しました。**、プログラムが選択されていません。Web サイトのURLとWeb サイトを確認してください。 後で破棄 | チェックしたweb サイト URLを使用したLLM アプリ - Playground アプリの詳細の作成 |
+| `playground-home.png` | セットアップ後のプレイグラウンドアプリページ：起動パス、テスト環境、生成されたアクションカード、デプロイ。 テスト環境のURL マスク、URLのコピー、アクションの管理、デプロイのコールアウト | Playground アプリページ – リンクのテスト、生成アクション、デプロイ |
+| `playground-repository-access.png` | 設定/一般：リポジトリ（名前がマスクされています）と、招待行がアウトライン化されたリポジトリアクセス。招待は送信されません | アプリ設定 – リポジトリアクセス |
+| `action-repository.png` | Cloud Manager プログラムとリポジトリが選択されました。**リポジトリが検証されました** （ウィザードヘッダーが切り抜かれました） | アクションインフラストラクチャの設定 – Cloud Manager プログラムとリポジトリが選択されました |
+| `widget-source.png` | **ウィジェットリポジトリを手動で選択**&#x200B;するウィジェットソース（Cloud Manager EDSは「近日公開予定」とマークされ、ウィザードヘッダーが切り抜かれる） | ウィジェットインフラストラクチャの設定 – ウィジェットソース |
 | `widget-repository.png` | GitHub以外のウィジェットリポジトリが検証されました。**Edge Delivery Services サイト**&#x200B;注 | ウィジェットインフラストラクチャの設定 – ウィジェットリポジトリが検証され、そのリンクされたEDS サイトが表示される |
-| `app-details.png` | アプリ名、リポジトリから設定されたAEM プログラムセット、Application Insights データリージョン | アプリの詳細 – 名前、AEM プログラム、およびApplication Insights データリージョン |
 | `settings-repositories.png` | Settings > Repository （Cloud Managerのリポジトリカードとリンクされたサイトの両方を含む） | アプリ設定 – リポジトリセクション |
-| `provisioning.png` | 承認済みLLM アプリの管理中の設定 | アプリのセットアップ - Adobeがインフラストラクチャの準備を行っています |
 
-最後のキャプチャ（`provisioning.png`と`da-write-permissions.png`を除く）: 2026-11-13、ステージ
+`create-options.png`、`playground-app-details.png`、`playground-home.png`の最後のキャプチャ
+`playground-repository-access.png`: 2026-11-26、Stage Unified内のローカル UI （`main` at cd2e7ba）
+シェル （`experience-stage.adobe.com`）、Frescopa Playground フィクスチャ アプリ。 本番環境ではまだ検証されていません。
+キャプチャなし：Playground設定の進行状況ページ（アプリの作成が必要）と独自のリポジトリ
+**アプリの詳細**&#x200B;手順（リポジトリの検証が必要）。
+
+以前のキャプチャ、古い4 ステップのウィザードヘッダーが`action-repository.png`から切り抜かれ
+2026-11-26の`widget-source.png`:
+2026-11-13、ステージ
 （`experience-stage.adobe.com/llm-apps`）、GitLab アクションおよびウィジェットのリポジトリを持ち込む
 独自のGit: プログラム、リポジトリ、サイト、オリジンの値はマスクされ、赤いアウトラインはコールアウトです。
 キャプチャされない：GitHub ウィジェットパス（AEM Code Syncのインストール、AEM設定の検証）。 まだ必要ありません
