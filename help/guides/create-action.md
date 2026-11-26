@@ -15,13 +15,13 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->このガイドでは、Adobe Edge Delivery Services （EDS）に関する基本的な知識を前提としています。 EDSを初めて使用する場合は、最初に[EDS開発者チュートリアル ](https://www.aem.live/developer/tutorial)および[ ブロックの探索](https://www.aem.live/docs/exploring-blocks)を読んで、ウィジェットを接続する前に、ブロック、`decorate`関数、EDS プロジェクト構造などの基本を学びます。
+>このガイドでは、Adobe Edge Delivery Services （EDS）に関する基本的な知識を前提としています。 EDSを初めて使用する場合は、最初に[EDS開発者チュートリアル &#x200B;](https://www.aem.live/developer/tutorial)および[&#x200B; ブロックの探索](https://www.aem.live/docs/exploring-blocks)を読んで、ウィジェットを接続する前に、ブロック、`decorate`関数、EDS プロジェクト構造などの基本を学びます。
 
 プラットフォームが作成しなかった機能を追加します。 [!DNL LLM Apps]でアクションを定義してから、そのハンドラーを構築し、アクションが視覚的な結果を示す場合は、そのウィジェットを作成します。
 
 **このガイドでは、** AI コーディング アシスタントを使用して、ハンドラーとウィジェットを作成およびチェックする新しいアクションを構築する方法について説明します。 以降の節では、レビュー用または手作業でアクションを構築するための各部分について詳しく説明します。
 
-最初のアプリの場合は、[ アプリを作成](/help/guides/create-app.md)してから[ アクションを作成](/help/guides/creating-actions.md)します。 アクションの作成ガイドでは、web サイトからの自動生成と手動での作成について説明します。
+最初のアプリの場合は、[&#x200B; アプリを作成](/help/guides/create-app.md)してから[&#x200B; アクションを作成](/help/guides/creating-actions.md)します。 アクションの作成ガイドでは、web サイトからの自動生成と手動での作成について説明します。
 
 ## 始める前に
 
@@ -54,7 +54,7 @@ ht-degree: 0%
 
 アシスタントを使用してアクションを作成するには：
 
-1. [ アクションメタデータの作成](#create-the-action-metadata)の説明に従って、[!DNL LLM Apps]でアクションを作成します。 **[!UICONTROL コード識別子]**&#x200B;と入力パラメーターに注意してください。 アクションの説明の方法がわからない場合は、保存する前にアシスタントに説明を依頼してください。
+1. [&#x200B; アクションメタデータの作成](#create-the-action-metadata)の説明に従って、[!DNL LLM Apps]でアクションを作成します。 **[!UICONTROL コード識別子]**&#x200B;と入力パラメーターに注意してください。 アクションの説明の方法がわからない場合は、保存する前にアシスタントに説明を依頼してください。
 1. ハンドラーリポジトリーとEDS リポジトリーを同じ親フォルダーにクローンします。
 
    ```text
@@ -66,7 +66,7 @@ ht-degree: 0%
 
 1. AI コーディングアシスタントでハンドラーリポジトリを開きます。 アシスタントが`.claude/skills/`からスキルを自動的に読み込まない場合は、「`.claude/skills/llm-apps-action-author/SKILL.md`を読んでフォローする」でプロンプトを開始します。
 1. コード識別子、入力パラメーター、アクションにウィジェットがあるかどうか、およびアクションの動作を示すプロンプトを入力します。 以下の例を参照してください。
-1. 変更点と概要を確認します。 次に、両方のリポジトリをプッシュし、[ ウィジェットページを公開し](#publish-the-widget-page)、ウィジェット URLを設定し、[ デプロイとテスト ](#deploy-and-test)の手順を実行します。
+1. 変更点と概要を確認します。 次に、両方のリポジトリをプッシュし、[&#x200B; ウィジェットページを公開し](#publish-the-widget-page)、ウィジェット URLを設定し、[&#x200B; デプロイとテスト &#x200B;](#deploy-and-test)の手順を実行します。
 
 ### プロンプト例
 
@@ -229,9 +229,9 @@ Invoked status text: Products found
 
 チェックボックスの下にある手順を確認して、概要を確認します。 機密性のない匿名化された意図に限定し、プライバシーポリシーにデータ収集を記載します。 命令は最大2,000文字を受け付けます。 **[!UICONTROL ユーザーインテントを収集]**&#x200B;をクリアして、概要を収集しません。
 
-![新しいアクションの作成 – ユーザーのインテントを収集し、デフォルトの手順を使用したアプリケーションインサイト ](/help/assets/guide-create-action/action-analytics-user-intent.png)
+![新しいアクションの作成 – ユーザーのインテントを収集し、デフォルトの手順を使用したアプリケーションインサイト &#x200B;](/help/assets/guide-create-action/action-analytics-user-intent.png)
 
-完全なフィールド定義については、[ アクションとウィジェットフィールド ](/help/reference/reference-docs.md)を参照してください。
+完全なフィールド定義については、[&#x200B; アクションとウィジェットフィールド &#x200B;](/help/reference/reference-docs.md)を参照してください。
 
 ## ウィジェットの設定
 
@@ -271,7 +271,7 @@ https://main--<repo>--<owner>.aem.live/<widget-page>
 
 ![新しいアクションの作成 – リソース、接続、フレーム、リダイレクト、およびベース URI ドメイン リストを使用したCSP設定](/help/assets/guide-create-action/widget-csp.png)
 
-ウィジェットページがまだ存在しない場合は、今のところテンプレート URLを空のままにします。 ウィジェットページ ](#publish-the-widget-page)を[公開した後に完成させます。
+ウィジェットページがまだ存在しない場合は、今のところテンプレート URLを空のままにします。 ウィジェットページ [&#128279;](#publish-the-widget-page)を公開した後に完成させます。
 
 ## アクションを保存
 
@@ -299,7 +299,7 @@ actions/
 
 フォルダー名は、アクションエディターに表示されるアクションのコード識別子と一致する必要があります。
 
-結果のコントラクトとハンドラーとウィジェットの関係について詳しくは、[生成ハンドラーのカスタマイズ ](/help/guides/customize-handler.md)を参照してください。
+結果のコントラクトとハンドラーとウィジェットの関係について詳しくは、[生成ハンドラーのカスタマイズ &#x200B;](/help/guides/customize-handler.md)を参照してください。
 
 ### ハンドラーコントラクト
 
@@ -349,7 +349,7 @@ structuredContent: {
 
 ### APIの接続
 
-サーバーサイドハンドラーでAPI呼び出しを保持します。 この例では、パブリック製品APIを呼び出します。 `PRODUCT_API_ORIGIN`という名前の[ アプリ変数](/help/guides/app-variables.md)でAPIのHTTPS オリジンを設定します。 この例では、上記で定義された`query`および`category` パラメーターを受け入れ、少なくとも1つのパラメーターを必要とし、資格情報は必要ありません。
+サーバーサイドハンドラーでAPI呼び出しを保持します。 この例では、パブリック製品APIを呼び出します。 `PRODUCT_API_ORIGIN`という名前の[&#x200B; アプリ変数](/help/guides/app-variables.md)でAPIのHTTPS オリジンを設定します。 この例では、上記で定義された`query`および`category` パラメーターを受け入れ、少なくとも1つのパラメーターを必要とし、資格情報は必要ありません。
 
 ```javascript
 const { getVariable } = require('@adobe/llm-apps-runtime');
@@ -450,7 +450,7 @@ test/
 npm test
 ```
 
-プロジェクトのレイアウトとローカル MCP テストについては、[ ローカルハンドラーの開発とテスト ](/help/reference/development.md)を参照してください。
+プロジェクトのレイアウトとローカル MCP テストについては、[&#x200B; ローカルハンドラーの開発とテスト &#x200B;](/help/reference/development.md)を参照してください。
 
 ## アクションをローカルでテストする
 
@@ -539,7 +539,7 @@ npx -y @adobe/aem-cli up
 
 次に、`http://localhost:3000/tools/widget-preview.html?block=search-products` を開きます。 生成されたEDS プロジェクトには、このプレビューページが含まれており、コンテンツページは必要ありません。
 
-ホストスタイル、フォローアップメッセージ、別のアクションの呼び出しなど、完全なブリッジ APIについては、[生成されたウィジェットのカスタマイズ ](/help/guides/widgets.md)を参照してください。
+ホストスタイル、フォローアップメッセージ、別のアクションの呼び出しなど、完全なブリッジ APIについては、[生成されたウィジェットのカスタマイズ &#x200B;](/help/guides/widgets.md)を参照してください。
 
 ## ウィジェットページの公開 {#publish-the-widget-page}
 
@@ -573,7 +573,7 @@ EDS サイトがページを提供するオリジンを使用します。 EDS �
 ## デプロイとテスト {#deploy-and-test}
 
 1. ハンドラーの変更を確定してプッシュします。 ウィジェットアクションの場合、ブロックが結合され、ウィジェットページが公開されていることを確認します。
-2. [ アプリを](/help/guides/deploy-your-app.md) ステージにデプロイします。
+2. [&#x200B; アプリを](/help/guides/deploy-your-app.md) ステージにデプロイします。
 3. [ChatGPT](/help/guides/test-in-chatgpt.md)または[Claude](/help/guides/test-in-claude.md)でアプリをテストします。
 4. アクションと、そのアクションを呼び出さない無関係なプロンプトに一致するプロンプトを使用して、アクションの選択を確認します。
 5. ステージが成功したら、実稼動環境にデプロイします。
