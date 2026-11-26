@@ -15,11 +15,11 @@ ht-degree: 1%
 
 LLM アプリには、アクションハンドラーとウィジェット用の2つのリポジトリと、それらを実行するサービスが必要です。 [概要](/help/overview/overview.md#key-concepts)で説明しているように、**アクションハンドラー**&#x200B;は製品の検索などのタスクを実行し、**ウィジェット**&#x200B;は会話のインタラクティブなエクスペリエンスとして結果を表示します。 [!DNL Adobe I/O Runtime]はデプロイされたハンドラーを実行し、[!DNL Edge Delivery Services]はウィジェットを提供します。
 
-**このガイドでは、** Playgroundと独自のリポジトリの選択方法、および各オプションを使用してアプリを作成する方法について説明します。 次に、Playground アプリをテストするか、独自のリポジトリを持つアプリの[ アクションの作成](/help/guides/creating-actions.md)を続行します。
+**このガイドでは、** Playgroundと独自のリポジトリの選択方法、および各オプションを使用してアプリを作成する方法について説明します。 次に、Playground アプリをテストするか、独自のリポジトリを持つアプリの[&#x200B; アクションの作成](/help/guides/creating-actions.md)を続行します。
 
 ## アプリの作成方法を選択 {#choose-option}
 
-[Adobe LLM アプリ ](https://experience.adobe.com/llm-apps)を開きます。 ウェルカムページには、アプリを作成する2つの方法があります。
+[Adobe LLM アプリ &#x200B;](https://experience.adobe.com/llm-apps)を開きます。 ウェルカムページには、アプリを作成する2つの方法があります。
 
 ![ようこそページ — LLM アプリを作成して遊び場で試す。赤いアウトラインが両方のオプションを示す](/help/assets/guide-infrastructure/create-options.png)
 
@@ -61,7 +61,7 @@ UIは、Playgroundをサンドボックス環境として説明します。実�
 1. アクション（メタデータ、テストを含むハンドラー、ウィジェット）を生成します。
 1. 生成されたアクションを確認し、アプリをステージにデプロイします。
 
-設定が失敗した場合は、**[!UICONTROL 設定が完了しませんでした]**&#x200B;というメッセージを読み、**[!UICONTROL 再試行]**&#x200B;を選択します。 ページで進行状況を確認できない場合は、バックグラウンドで設定を続行します。**[!UICONTROL もう一度チェック]**&#x200B;を選択します。 ページに「**[!UICONTROL アプリがステージ]**&#x200B;にデプロイされませんでした」と表示された場合、[ アクションを確認](/help/guides/creating-actions.md#review-generated-actions)し、[ アプリを自分でデプロイ ](/help/guides/deploy-your-app.md)します。
+設定が失敗した場合は、**[!UICONTROL 設定が完了しませんでした]**&#x200B;というメッセージを読み、**[!UICONTROL 再試行]**&#x200B;を選択します。 ページで進行状況を確認できない場合は、バックグラウンドで設定を続行します。**[!UICONTROL もう一度チェック]**&#x200B;を選択します。 ページに「**[!UICONTROL アプリがステージ]**&#x200B;にデプロイされませんでした」と表示された場合、[&#x200B; アクションを確認](/help/guides/creating-actions.md#review-generated-actions)し、[&#x200B; アプリを自分でデプロイ &#x200B;](/help/guides/deploy-your-app.md)します。
 
 >[!IMPORTANT]
 >
@@ -75,7 +75,7 @@ UIは、Playgroundをサンドボックス環境として説明します。実�
 
 1. **アプリをテストし、リンクをチームメイトと共有します。** 「**[!UICONTROL URLをコピー]**」を選択して、**[!UICONTROL テスト環境]** リンク、アプリのステージ MCP サーバーURLをコピーします。 [ChatGPT](/help/guides/test-in-chatgpt.md)または[Claude](/help/guides/test-in-claude.md)でアプリをテストし、チームと共有します。 テストのガイダンスについては、**[!UICONTROL ガイドライン]**&#x200B;を参照してください。
 1. **作成したアクションとウィジェットを確認します。** 各カードには、アクションとそのウィジェットのプレビューが表示されます。 「**[!UICONTROL アクションの管理]**」を選択して、アクションを開いたり、編集したり、新しいアクションを追加したりします。 [生成されたアクションの確認](/help/guides/creating-actions.md#review-generated-actions)を参照してください。
-1. **アプリをカスタマイズして、変更をデプロイします。** ハンドラーリポジトリまたはウィジェットリポジトリのUIでビジネスロジックを変更し、**[!UICONTROL デプロイ]**&#x200B;を選択します。 ヘルプについては、**[!UICONTROL カスタマイズ ガイド]**&#x200B;を選択してください。 [生成ハンドラーのカスタマイズ ](/help/guides/customize-handler.md)および[生成ウィジェットのカスタマイズ ](/help/guides/widgets.md)を参照してください。
+1. **アプリをカスタマイズして、変更をデプロイします。** ハンドラーリポジトリまたはウィジェットリポジトリのUIでビジネスロジックを変更し、**[!UICONTROL デプロイ]**&#x200B;を選択します。 ヘルプについては、**[!UICONTROL カスタマイズ ガイド]**&#x200B;を選択してください。 [生成ハンドラーのカスタマイズ &#x200B;](/help/guides/customize-handler.md)および[生成ウィジェットのカスタマイズ &#x200B;](/help/guides/widgets.md)を参照してください。
 
 ### Playground リポジトリでの作業 {#playground-repository-access}
 
@@ -85,7 +85,7 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 1. **[!UICONTROL アクセス]**&#x200B;で、**[!UICONTROL 編集可能]**&#x200B;または&#x200B;**[!UICONTROL 表示可能]**&#x200B;を選択します。
 1. **[!UICONTROL 招待]**&#x200B;を選択します。
 
-![ アプリ設定 – マスクされたリポジトリ名を持つリポジトリセクション、およびGitHub ユーザー名、アクセス、招待コントロールを使用したリポジトリアクセスの概要](/help/assets/guide-infrastructure/playground-repository-access.png)
+![&#x200B; アプリ設定 – マスクされたリポジトリ名を持つリポジトリセクション、およびGitHub ユーザー名、アクセス、招待コントロールを使用したリポジトリアクセスの概要](/help/assets/guide-infrastructure/playground-repository-access.png)
 
 各招待では、両方のリポジトリにアクセスできます。 1つのアプリには最大10人の共同作業者を設定できます。 上記の&#x200B;**[!UICONTROL リポジトリ]** セクションには、リポジトリが一覧表示されます。アプリの作成後にリポジトリを変更することはできません。
 
@@ -114,9 +114,9 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 ウィジェットは[!DNL Edge Delivery Services] （EDS） サイトから提供され、ウィジェット リポジトリはそのサイトのコードを保持します。 ウィジェットリポジトリがEDS サイトに属しているか、またはが属していることを確認します。 1つを設定するには2つの方法があります。
 
 - **任意のGit プロバイダーで、自分のGitを持ち込む。** [!DNL Cloud Manager]でEDS サイトを作成し、**自分のGitを持ち込む**&#x200B;でリポジトリにリンクします。 次に、[!DNL Cloud Manager]はリポジトリのコードをサイトに同期します。 ウィザードを開始する前に、これを行います。 [独自のGitを持ち込む](https://www.aem.live/developer/byo-git)を参照してください。
-- **A [!DNL GitHub] リポジトリ、およびAEM Code Sync。** [Edge Delivery Services チュートリアル ](https://www.aem.live/developer/tutorial)のように、自分でEDS サイトを設定します。 このウィザードでは、AEM Code Syncのインストールと、リポジトリの検証後のアクセス権の確認について説明します。
+- **A [!DNL GitHub] リポジトリ、およびAEM Code Sync。** [Edge Delivery Services チュートリアル &#x200B;](https://www.aem.live/developer/tutorial)のように、自分でEDS サイトを設定します。 このウィザードでは、AEM Code Syncのインストールと、リポジトリの検証後のアクセス権の確認について説明します。
 
-ウィジェットステップは、適用されるケースを検出します。 [ ウィジェットインフラストラクチャの設定](#set-up-the-widget-infrastructure)を参照してください。
+ウィジェットステップは、適用されるケースを検出します。 [&#x200B; ウィジェットインフラストラクチャの設定](#set-up-the-widget-infrastructure)を参照してください。
 
 >[!TIP]
 >
@@ -135,9 +135,9 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 3. 「**[!UICONTROL リポジトリを検証]**」を選択します。 検証により、Adobe LLM Apps ボイラープレートを使用して空のリポジトリが初期化されます。 既存のリポジトリには、互換性のあるアクションプロジェクトが含まれている必要があります。
 4. **[!UICONTROL Repository validated]**&#x200B;が表示されたら、**[!UICONTROL 次の手順]**&#x200B;を選択します。
 
-![ アクションインフラストラクチャの設定 – Cloud Manager プログラムとリポジトリが選択され、リポジトリが検証されました](/help/assets/guide-infrastructure/action-repository.png)
+![&#x200B; アクションインフラストラクチャの設定 – Cloud Manager プログラムとリポジトリが選択され、リポジトリが検証されました](/help/assets/guide-infrastructure/action-repository.png)
 
-プラットフォームは、生成されたアクションコードをこのリポジトリのブランチにプッシュします。 **[!UICONTROL レビュー済みとしてマーク]**&#x200B;を選択すると、ブランチが結合されます。 [ アクションの作成](/help/guides/creating-actions.md)を参照してください。
+プラットフォームは、生成されたアクションコードをこのリポジトリのブランチにプッシュします。 **[!UICONTROL レビュー済みとしてマーク]**&#x200B;を選択すると、ブランチが結合されます。 [&#x200B; アクションの作成](/help/guides/creating-actions.md)を参照してください。
 
 ### ウィジェットインフラストラクチャの設定 {#set-up-the-widget-infrastructure}
 
@@ -145,7 +145,7 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 
 1. **[!UICONTROL ウィジェットソース]**&#x200B;で、**[!UICONTROL ウィジェットリポジトリを手動で選択]**&#x200B;を選択します。
 
-   ![ ウィジェットインフラストラクチャの設定 – ウィジェットリポジトリを手動で選択したウィジェットソース ](/help/assets/guide-infrastructure/widget-source.png)
+   ![&#x200B; ウィジェットインフラストラクチャの設定 – ウィジェットリポジトリを手動で選択したウィジェットソース &#x200B;](/help/assets/guide-infrastructure/widget-source.png)
 
 2. **[!UICONTROL Cloud Manager プログラム]**&#x200B;で、ウィジェットリポジトリを含むプログラムを選択します。 アクションリポジトリのプログラムとは異なる場合があります。
 3. **[!UICONTROL Edge Delivery Services リポジトリ]**&#x200B;で、ウィジェットリポジトリを選択します。 アクションリポジトリは選択しないでください。
@@ -157,7 +157,7 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 
 [!DNL GitLab]、[!DNL Bitbucket]、[!DNL Azure DevOps]または[!DNL GitHub Enterprise]のリポジトリの場合、検証は、[!DNL Cloud Manager]がリポジトリにリンクしているEDS サイトを見つけます。 ウィザードに、**[!UICONTROL Edge Delivery Services サイト]**&#x200B;の下のサイトが表示されます。
 
-![Widget インフラストラクチャのセットアップ – ウィジェットリポジトリが検証され、Cloud Managerが同期するEdge Delivery Services サイト ](/help/assets/guide-infrastructure/widget-repository.png)が表示されました
+![Widget インフラストラクチャのセットアップ – ウィジェットリポジトリが検証され、Cloud Managerが同期するEdge Delivery Services サイト &#x200B;](/help/assets/guide-infrastructure/widget-repository.png)が表示されました
 
 [!DNL Cloud Manager]はリポジトリのコードをそのサイトに同期するので、AEM Code Syncは必要ありません。 **[!UICONTROL 次の手順]**&#x200B;を選択します。
 
@@ -183,20 +183,20 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 2. **権限** シートを開きます。 存在しない場合は、**[!UICONTROL シートを追加]**&#x200B;を選択し、`permissions`という名前を付け、列ヘッダー&#x200B;**パス**、**グループ**、**アクション**&#x200B;を追加します。 **コメント**&#x200B;列を追加して、各ルールを説明することもできます。
 3. サイト内のすべてのコンテンツに対するAdobe アカウントの書き込みアクセス権を付与する行を追加します。**パス**&#x200B;のサイトのコンテンツパス、**グループ**&#x200B;のAdobe アカウントの電子メール、および&#x200B;**アクション**&#x200B;の`write`を使用します。 設定を保存します。
 
-   ![ グループ列にアカウントの例を示すDA権限シートと、アクション列に書き込みアクセス権](/help/assets/guide-infrastructure/da-write-permissions.png)
+   ![&#x200B; グループ列にアカウントの例を示すDA権限シートと、アクション列に書き込みアクセス権](/help/assets/guide-infrastructure/da-write-permissions.png)
 
    このスクリーンショットは架空のアカウントを使用しています。 `widget-author@example.com`をAdobe アカウントの電子メールに置き換え、組織全体の`/ + **`の例ではなく、サイトのコンテンツパスを使用します。 `CONFIG`行は構成管理者用です。コンテンツへのアクセス権を付与するために変更する必要はありません。
 
 AEM サイトの役割は、DA書き込みアクセス権を付与しません。 組織全体の書き込みアクセス権は必要ありません。
 
-DA権限の設定について詳しくは、[権限とセキュリティ ](https://www.aem.live/docs/ew/administering/permissions)を参照してください。
+DA権限の設定について詳しくは、[権限とセキュリティ &#x200B;](https://www.aem.live/docs/ew/administering/permissions)を参照してください。
 
 ##### AEM設定の検証 {#validate-aem-setup}
 
 1. [!DNL LLM Apps]に戻り、**[!UICONTROL AEM設定の検証]**&#x200B;を選択します。
 2. **[!UICONTROL AEM設定が確認されました]**&#x200B;が表示されたら、**[!UICONTROL 次の手順]**&#x200B;を選択します。
 
-検証に失敗した場合は、メッセージに従って[AEM サイト アクセス ](#aem-site-access)または[DA書き込みアクセス ](#da-write-access)を確認し、もう一度検証します。
+検証に失敗した場合は、メッセージに従って[AEM サイト アクセス &#x200B;](#aem-site-access)または[DA書き込みアクセス &#x200B;](#da-write-access)を確認し、もう一度検証します。
 
 >[!NOTE]
 >
@@ -221,13 +221,13 @@ DA権限の設定について詳しくは、[権限とセキュリティ ](https
 
 後でリポジトリを確認するには、アプリの&#x200B;**[!UICONTROL 設定]**&#x200B;を開きます。 「**[!UICONTROL リポジトリ]**」セクションには、各リポジトリのプログラムと名前、および「自分のGitを取り込む」を使用するウィジェットリポジトリのEDS サイトとオリジンが表示されます。 アプリの作成後にリポジトリを変更することはできません。
 
-![ アプリの設定 – ボイラープレートとEdge Delivery Services リポジトリ（リンクされたサイトとオリジンを含む）を含むリポジトリセクション ](/help/assets/guide-infrastructure/settings-repositories.png)
+![&#x200B; アプリの設定 – ボイラープレートとEdge Delivery Services リポジトリ（リンクされたサイトとオリジンを含む）を含むリポジトリセクション &#x200B;](/help/assets/guide-infrastructure/settings-repositories.png)
 
 Adobe LLM アプリ [!DNL GitHub] アプリで以前に作成されたアプリは、既存のリポジトリで引き続き使用できます。
 
 ## 次の手順
 
-- **遊び場アプリ：** [ テストリンクで](#use-the-playground)をテストし、次に[ ハンドラー](/help/guides/customize-handler.md)と[ ウィジェット ](/help/guides/widgets.md)をカスタマイズします。
-- 独自のリポジトリを持つ&#x200B;**アプリ：**&#x200B;で[ アクションの作成](/help/guides/creating-actions.md)を続行してweb サイトを分析するか、自分でアクションを作成します。
+- **遊び場アプリ：** [&#x200B; テストリンクで](#use-the-playground)をテストし、次に[&#x200B; ハンドラー](/help/guides/customize-handler.md)と[&#x200B; ウィジェット &#x200B;](/help/guides/widgets.md)をカスタマイズします。
+- 独自のリポジトリを持つ&#x200B;**アプリ：**&#x200B;で[&#x200B; アクションの作成](/help/guides/creating-actions.md)を続行してweb サイトを分析するか、自分でアクションを作成します。
 
-アクションメタデータ、ハンドラー、ウィジェット、およびデプロイされたMCP サーバーの関係については、[ アプリケーションの接続方法](/help/guides/app-architecture.md)を参照してください。
+アクションメタデータ、ハンドラー、ウィジェット、およびデプロイされたMCP サーバーの関係については、[&#x200B; アプリケーションの接続方法](/help/guides/app-architecture.md)を参照してください。
