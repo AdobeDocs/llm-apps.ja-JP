@@ -2,7 +2,7 @@
 user-guide-title: LLM アプリガイド
 breadcrumb-title: LLM アプリ
 user-guide-description: Adobe LLM アプリを使用して、ChatGPTなどのサポートされているLLM プラットフォームでインタラクティブなエクスペリエンスを構築、カスタマイズ、デプロイ、テストします。
-source-git-commit: 02e98d7cd1f577139186cdf5becafe1a500dface
+source-git-commit: 9d0aaec2bcbccb3a2c09cc1337795c9414cc3fd0
 workflow-type: tm+mt
 source-wordcount: '137'
 ht-degree: 5%
