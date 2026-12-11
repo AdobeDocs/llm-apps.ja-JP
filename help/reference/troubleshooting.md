@@ -4,7 +4,7 @@ description: インフラストラクチャ、アクション生成、ハンド�
 source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
 workflow-type: tm+mt
 source-wordcount: '1674'
-ht-degree: 0%
+ht-degree: 1%
 ---
 
 # トラブルシューティング {#troubleshooting}
@@ -23,7 +23,7 @@ ht-degree: 0%
 | **[!UICONTROL Web サイトを確認]**&#x200B;できません | アドレスがログインせずに読み込まれるパブリック HTTPS Web サイトであることを確認してから、もう一度確認してください。 このチェックは、アクション生成と同じようにサイトを開きます。 [遊び場アプリの作成](/help/guides/create-app.md#playground)を参照してください |
 | AEM プログラムはありません | 管理者にプログラムへのアクセスを依頼します。 読み込みに失敗した場合は、**プログラムの読み込みを再試行**&#x200B;を選択します |
 | 新しいリポジトリが表示されない | リポジトリをプライベートリポジトリとしてCloud Manager プログラムに追加し、そのステータスが&#x200B;**Ready**&#x200B;になるまで待ってから、リポジトリリストを再度開きます。 Cloud ManagerのAdobeでホストされているリポジトリはサポートされていません |
-| Edge Delivery Services サイトがリンクされていません | GitHub上にないウィジェットリポジトリは、Cloud ManagerのEDS サイトにリンクしてBring Your Own Gitで管理する必要があります。 リンクしてから、「**リポジトリを検証**」をもう一度選択します。 [独自のGitを持ち込む](https://www.aem.live/developer/byo-git)を参照してください |
+| リンクされた Edge Delivery Services サイトはありません | GitHub上にないウィジェットリポジトリは、Cloud ManagerのEDS サイトにリンクしてBring Your Own Gitで管理する必要があります。 リンクしてから、「**リポジトリを検証**」をもう一度選択します。 [独自のGitを持ち込む](https://www.aem.live/developer/byo-git)を参照してください |
 | アクションまたはウィジェットリポジトリの検証が失敗する | 互換性のある既存のプロジェクトまたは空のリポジトリを使用します。 アクションとウィジェットに個別のリポジトリを使用してから、**リポジトリの検証**&#x200B;をもう一度選択します |
 | AEM サイトの設定またはアクセスの検証に失敗する（GitHub ウィジェットリポジトリ） | [AEM サイト アクセスの設定](/help/guides/create-app.md#aem-site-access)に従います。 新しいCode Sync インストールの場合は、確認ページウィザードを実行します。 既存のサイトの場合は、インストールを保持し、サイト管理者にAEM User Admin経由でAdobe アカウント `admin`のアクセス権を付与するように依頼します。 Code Syncがウィジェットリポジトリをカバーしていることを確認し、**AEM設定の検証**&#x200B;を選択します |
 | DA書き込みアクセスが必要です | DA組織管理者に、LLM Appsで使用するAdobe アカウントにサイト内のすべてのコンテンツへの書き込みアクセス権を付与するように依頼します。 [DAへの書き込みアクセス権を付与](/help/guides/create-app.md#da-write-access)してから、そのアカウントでログインし、**AEM設定の検証**&#x200B;を選択します。 AEM サイトの役割がDA権限を付与しない |
