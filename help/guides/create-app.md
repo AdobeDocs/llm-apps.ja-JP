@@ -104,7 +104,7 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 
 - アプリが属するAEM環境でアプリを管理するための権限：その[!DNL Cloud Manager] プログラム、**開発者**&#x200B;の役割、[!DNL App Builder]の使用権限、および環境内の&#x200B;**AEM管理者** メンバーシップへのアクセス。 [&#x200B; アプリの作成と管理の権限](/help/guides/permissions.md)を参照してください。
 - 同じ[!DNL Cloud Manager] プログラム内の2つのリポジトリ （アクションハンドラー用とウィジェット用の1つ）。 空のリポジトリは問題ありません。これには、作成されたREADMEとそのGit ホストのみを含むリポジトリが含まれます。
-- 両方のリポジトリ [がプライベートリポジトリとしてCloud Manager](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-manager/content/managing-code/external-repositories)に追加され、所有権が検証され、ステータスは&#x200B;**準備完了**&#x200B;です。 [!DNL Cloud Manager]は書き込み可能である必要があります。読み取り専用アクセストークンだけでは不十分です。
+- 両方のリポジトリ [がプライベートリポジトリとしてCloud Manager](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-manager/content/managing-code/external-repositories)に追加され、所有権が検証され、ステータスは&#x200B;**準備完了**&#x200B;です。 [!DNL Cloud Manager]は書き込み可能である必要があります。読み取り専用アクセストークンだけでは不十分です。
 
 自分がホストしているリポジトリのみが一覧表示されます。 [!DNL Cloud Manager]でAdobeによってホストされているリポジトリはサポートされていません。
 
