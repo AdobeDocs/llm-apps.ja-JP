@@ -19,7 +19,7 @@ ht-degree: 1%
 
 **このガイドでは、** [!DNL LLM Apps]の機能、アプリの背後にある主な概念、最初のアプリの構築を開始する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3504875/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504876/?captions=jpn&learn=on&enablevpops)
 
 [!DNL LLM Apps]を[[!DNL AEM Experience Hub]](https://experience.adobe.com/experiencemanager/)から開くか、[experience.adobe.com/llm-apps](https://experience.adobe.com/llm-apps)に直接移動できます。
 
