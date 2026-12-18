@@ -1,9 +1,9 @@
 ---
 title: ChatGPT プラグインとしてLLM アプリをテストする
 description: Adobe LLM Apps MCP サーバーのURLからChatGPT プラグインを作成し、会話でテストします。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '641'
+source-wordcount: '642'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ ht-degree: 0%
 
 ## カスタム MCP サーバーへのアクセスを確認する
 
-[ChatGPT プラグイン &#x200B;](https://chatgpt.com/plugins)を開き、アカウントでカスタム MCP サーバーの追加が許可されていることを確認します。 アカウントで開発者モードが必要な場合は、アカウントのコントロールを使用してそのモードを有効にします。 カスタム MCP サーバーオプションが見つからないか、ブロックされている場合は、ワークスペース管理者に問い合わせます。
+[ChatGPT プラグイン ](https://chatgpt.com/plugins)を開き、アカウントでカスタム MCP サーバーの追加が許可されていることを確認します。 アカウントで開発者モードが必要な場合は、アカウントのコントロールを使用してそのモードを有効にします。 カスタム MCP サーバーオプションが見つからないか、ブロックされている場合は、ワークスペース管理者に問い合わせます。
 
 ## MCP サーバーのURLをコピー
 
@@ -36,7 +36,7 @@ ht-degree: 0%
 ## プラグインの作成
 
 1. [chatgpt.com/plugins](https://chatgpt.com/plugins)を開きます。
-2. **+**&#x200B;を選択してから、**[!UICONTROL カスタム MCP サーバー]**&#x200B;を追加します。
+2. Select **[!UICONTROL Add]**、カスタム MCP サーバー&#x200B;]**を追加します。**[!UICONTROL 
 3. 接続を設定します。
    - **[!UICONTROL Name]** — プラグイン名。
    - **[!UICONTROL 説明]** — オプション。
@@ -47,8 +47,8 @@ ht-degree: 0%
    >
    >エンドユーザー認証を有効にしている場合は、すべてのアクションが&#x200B;**[!UICONTROL 必須]**&#x200B;に設定されている場合は&#x200B;**[!UICONTROL OAuth]**&#x200B;を選択し、パブリック アクションと保護アクションの組み合わせで&#x200B;**[!UICONTROL 混在]**&#x200B;を選択します。これらのオプションが提供されます。 [独自のID プロバイダーでエンドユーザーを認証する](/help/guides/authentication.md)を参照してください。
 
-4. 「**[!UICONTROL I understand and want to continue]**」を選択します。
-5. 「**[!UICONTROL プラグインとして作成]**」を選択します。
+4. Select **[!UICONTROL 理解し、続けたいと思います]**。
+5. Select **[!UICONTROL プラグインとして作成]**。
 6. 検出されたツールとメタデータを確認し、生成されたプラグインをインストールまたは接続します。 アプリに必要な場合は、ログインを完了してください。
 
 OpenAIは設定UIを所有し、そのレイアウトはアカウントによって異なります。 表示されるラベルが異なる場合は、現在の[接続手順](https://developers.openai.com/plugins/deploy/connect-chatgpt)に従います。
@@ -72,18 +72,18 @@ OpenAIは設定UIを所有し、そのレイアウトはアカウントによっ
 
 ### オプションの拡張機能をテスト
 
-[ChatGPT拡張機能](/help/guides/chatgpt-extensions.md)を設定した場合は、選択した各エントリポイント、表示設定、コンポーザー検索を試し、その結果をガイドの期待される動作と比較してください。 複数のエントリポイントで同じウィジェットを使用する場合は、選択したすべての開き方（グローバルウィジェットまたはスレッド用のファイルを含まない場合を含む）をテストします。 アプリを接続したり、会話でアクションを呼び出したりしても、これらの機能は確認されません。 最初に[&#x200B; クライアントの要件](/help/guides/chatgpt-extensions.md#before-you-begin)を確認します。ファイルのエントリーポイントにはデスクトップが必要で、OpenAIの拡張機能のweb サポートは従来のChatGPTを除外します。
+[ChatGPT拡張機能](/help/guides/chatgpt-extensions.md)を設定した場合は、選択した各エントリポイント、表示設定、コンポーザー検索を試し、その結果をガイドの期待される動作と比較してください。 複数のエントリポイントで同じウィジェットを使用する場合は、選択したすべての開き方（グローバルウィジェットまたはスレッド用のファイルを含まない場合を含む）をテストします。 アプリを接続したり、会話でアクションを呼び出したりしても、これらの機能は確認されません。 最初に[ クライアントの要件](/help/guides/chatgpt-extensions.md#before-you-begin)を確認します。ファイルのエントリーポイントにはデスクトップが必要で、OpenAIの拡張機能のweb サポートは従来のChatGPTを除外します。
 
 ## アプリの変更後に更新
 
 アクションの説明、入力、認証、またはウィジェット設定を変更した後：
 
 1. 更新されたアプリを同じ環境にデプロイします。
-2. [ChatGPT プラグイン &#x200B;](https://chatgpt.com/plugins)で接続を開き、**[!UICONTROL 更新]**&#x200B;を選択します。
+2. [ChatGPT プラグイン ](https://chatgpt.com/plugins)で接続を開き、**[!UICONTROL 更新]**&#x200B;を選択します。
 3. 通知されたアクションが変更されたことを確認します。
 4. 新しい会話を開始し、影響を受けるテストを繰り返します。
 
 ## 次の手順
 
-- [生成されたウィジェットをカスタマイズ &#x200B;](/help/guides/widgets.md)。
+- [生成されたウィジェットをカスタマイズ ](/help/guides/widgets.md)。
 - [最初からアクションを作成](/help/guides/create-action.md)。

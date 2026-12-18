@@ -1,9 +1,9 @@
 ---
 title: アプリをデプロイ
 description: LLM アプリ UIを使用して、Adobe LLM アプリをステージングおよび実稼動環境にデプロイする方法について説明します。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '486'
 ht-degree: 0%
 ---
 
@@ -17,15 +17,17 @@ ht-degree: 0%
 
 **このガイドでは、** アプリをステージングにデプロイし、デプロイメント結果を確認し、テスト用にMCP サーバーのURLをコピーする方法について説明します。 テストが成功した後、実稼動環境にデプロイします。
 
+独自のリポジトリを使用してアプリをデプロイするには、[ アプリを変更する権限](/help/guides/permissions.md#own-repositories)が必要です。 アプリに&#x200B;**[!UICONTROL 読み取り専用]**&#x200B;と表示されている場合、**[!UICONTROL デプロイ]**&#x200B;は利用できません。[読み取り専用アプリ ](/help/guides/permissions.md#read-only)を参照してください。
+
 ## デプロイメントを開始
 
 アプリの詳細ページを開き、**[!UICONTROL デプロイ]**&#x200B;を選択します。
 
-ターゲット環境を選択し、**[!UICONTROL デプロイ]**&#x200B;を選択します。
+対象の環境をSelectしてから、**[!UICONTROL デプロイ]**&#x200B;を選択します。
 
-ハンドラーで[&#x200B; アプリ変数](/help/guides/app-variables.md)を使用している場合は、デプロイする前にターゲット環境に設定します。 追加、更新、または削除された変数は、このデプロイメントで有効になります。ステージングと実稼動には独立した値があります。
+ハンドラーで[ アプリ変数](/help/guides/app-variables.md)を使用している場合は、デプロイする前にターゲット環境に設定します。 追加、更新、または削除された変数は、このデプロイメントで有効になります。ステージングと実稼動には独立した値があります。
 
-![&#x200B; デプロイ – ターゲット環境を選択](/help/assets/guide-onboarding-agent/deploy-stage.png)
+![ デプロイ – ターゲット環境を選択](/help/assets/guide-onboarding-agent/deploy-stage.png)
 
 デプロイメントは、次の4つの手順で実行されます。
 
@@ -40,17 +42,17 @@ ht-degree: 0%
 
 ## デプロイメントが成功した後
 
-すべての手順が完了すると、ダイアログに「**デプロイが成功しました**」と表示されます。
+すべての手順が完了すると、ダイアログに「**[!UICONTROL デプロイが成功しました]**」と表示されます。
 
-ダイアログを閉じるには、**閉じる**&#x200B;を選択します。 アプリの詳細ページで、**[!UICONTROL アプリのテスト]**&#x200B;までスクロールします。
+ダイアログを閉じるには、**[!UICONTROL 閉じる]**&#x200B;を選択します。 アプリの詳細ページで、**[!UICONTROL アプリのテスト]**&#x200B;までスクロールします。
 
-![&#x200B; アプリの詳細 – MCP サーバーのURLをコピー](/help/assets/guide-onboarding-agent/app-mcp-url.png)
+![ アプリの詳細 – MCP サーバーのURLをコピー](/help/assets/guide-onboarding-agent/app-mcp-url.png)
 
-デプロイされた各環境には、MCP サーバーのURLが表示されます。 「**[!UICONTROL URLをコピー]**」を選択し、それを使用してターゲット LLM プラットフォームでプラグインまたはコネクタを作成します。
+デプロイされた各環境には、MCP サーバーのURLが表示されます。 Select **[!UICONTROL URL]**&#x200B;をコピーし、それを使用してターゲット LLM プラットフォームでプラグインまたはコネクタを作成します。
 
 **デプロイメント履歴** セクションには、最新10件のデプロイメントが表示されます。
 
-![&#x200B; デプロイメント履歴](/help/assets/guide-deploy/deployment-history.png)
+![ デプロイメント履歴](/help/assets/guide-deploy/deployment-history.png)
 
 各行には、ターゲット **環境** （ステージまたは実稼動）、**ステータス** （成功または失敗）、**デプロイ日**&#x200B;が表示されます。 この表を使用して、デプロイメントの日付を追跡し、最新のデプロイメントが成功したことを確認します。
 
@@ -60,10 +62,10 @@ ht-degree: 0%
 
 毎回ターゲット環境を確認してください。 ステージにデプロイしても、実稼動に同じ変更がデプロイされません。
 
-アプリがAnalytics ランタイムまたはSDKの要件を満たさない場合は、再デプロイする前に[既存のアプリをアップグレード &#x200B;](/help/guides/upgrade-existing-app.md)してください。
+アプリがAnalytics ランタイムまたはSDKの要件を満たさない場合は、再デプロイする前に[既存のアプリをアップグレード ](/help/guides/upgrade-existing-app.md)してください。
 
 ## 次の手順
 
-- [&#x200B; デプロイされたアプリをChatGPT プラグインとしてテストします](/help/guides/test-in-chatgpt.md)。
-- [&#x200B; デプロイされたアプリをClaude コネクタとしてテストします](/help/guides/test-in-claude.md)。
-- [&#x200B; アプリのイベントをAdobe AnalyticsまたはCustomer Journey Analyticsに送信](/help/guides/analytics-setup.md)。
+- [ デプロイされたアプリをChatGPT プラグインとしてテストします](/help/guides/test-in-chatgpt.md)。
+- [ デプロイされたアプリをClaude コネクタとしてテストします](/help/guides/test-in-claude.md)。
+- [ アプリのイベントをAdobe AnalyticsまたはCustomer Journey Analyticsに送信](/help/guides/analytics-setup.md)。
