@@ -73,18 +73,18 @@ LLM プラットフォームがアクションを呼び出したときに実行�
 └────────────────────┘          └────────────────────┘          └────────────────────┘
 ```
 
-ビルドする内容とコンポーネントの連携の仕組みについて詳しくは、[ アプリを連携させる方法](/help/guides/app-architecture.md)を参照してください。
+ビルドする内容とコンポーネントの連携の仕組みについて詳しくは、[&#x200B; アプリを連携させる方法](/help/guides/app-architecture.md)を参照してください。
 
 ## 今すぐ始める {#choose-your-journey}
 
 アプリを構築するには、次の3つのステップを踏みます。
 
-1. [ アプリを作成](/help/guides/create-app.md)。 Select **[!UICONTROL Playground]**&#x200B;で試して、web サイトから作成されたテスト用アプリを入手するか、**[!UICONTROL 独自のリポジトリを使用して[!DNL Cloud Manager]に追加したLLM アプリ]**&#x200B;を作成します。
-2. [ アクションを作成](/help/guides/creating-actions.md)。 Playground アプリは、アクションを生成、レビュー、およびステージングに自動的にデプロイします。 独自のリポジトリを持つアプリの場合、プラットフォームでweb サイトを分析してアクションを生成するか、自分で作成します。
-3. [ アプリをデプロイしてテスト ](/help/guides/deploy-your-app.md)。 生成された作業を確認し、ステージにデプロイし、サポートされているLLM プラットフォームでテストします。
+1. [&#x200B; アプリを作成](/help/guides/create-app.md)。 Select **[!UICONTROL Playground]**&#x200B;で試して、web サイトから作成されたテスト用アプリを入手するか、**[!UICONTROL 独自のリポジトリを使用して[!DNL Cloud Manager]に追加したLLM アプリ]**&#x200B;を作成します。
+2. [&#x200B; アクションを作成](/help/guides/creating-actions.md)。 Playground アプリは、アクションを生成、レビュー、およびステージングに自動的にデプロイします。 独自のリポジトリを持つアプリの場合、プラットフォームでweb サイトを分析してアクションを生成するか、自分で作成します。
+3. [&#x200B; アプリをデプロイしてテスト &#x200B;](/help/guides/deploy-your-app.md)。 生成された作業を確認し、ステージにデプロイし、サポートされているLLM プラットフォームでテストします。
 
-独自のリポジトリを使用してアプリを作成または変更するには、特定の[!DNL Cloud Manager]、Admin ConsoleおよびAEM権限が必要です。[ アプリを作成および管理するための権限](/help/guides/permissions.md)を参照してください。
+独自のリポジトリを使用してアプリを作成または変更するには、特定の[!DNL Cloud Manager]、Admin ConsoleおよびAEM権限が必要です。[&#x200B; アプリを作成および管理するための権限](/help/guides/permissions.md)を参照してください。
 
-自動生成は、サンプルの動作を最初に示します。 このアプリを顧客が利用できるようにするには、[ ハンドラーをシステムに接続](/help/guides/customize-handler.md)し、[ ウィジェットをカスタマイズ ](/help/guides/widgets.md)します。
+自動生成は、サンプルの動作を最初に示します。 このアプリを顧客が利用できるようにするには、[&#x200B; ハンドラーをシステムに接続](/help/guides/customize-handler.md)し、[&#x200B; ウィジェットをカスタマイズ &#x200B;](/help/guides/widgets.md)します。
 
 自分の[!DNL Adobe Analytics]または[!DNL Customer Journey Analytics]のアプリについて報告するには、[Adobe AnalyticsとCustomer Journey Analyticsの設定](/help/guides/analytics-setup.md)を参照してください。
