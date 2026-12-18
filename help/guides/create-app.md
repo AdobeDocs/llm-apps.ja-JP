@@ -1,9 +1,9 @@
 ---
 title: アプリを作成
 description: Web サイトから、または独自のリポジトリをCloud Managerに追加して、PlaygroundでAdobe LLM アプリを作成します。
-source-git-commit: cb0a377f77718998dbadf839cbc8337fc81f6f75
+source-git-commit: 62aaf04d1baea91a6df4cf052a05831007a739e0
 workflow-type: tm+mt
-source-wordcount: '2451'
+source-wordcount: '2546'
 ht-degree: 1%
 ---
 
@@ -26,27 +26,26 @@ LLM アプリには、アクションハンドラーとウィジェット用の2
 | | **[!UICONTROL 遊び場で試す]** | **[!UICONTROL LLM アプリの作成]** |
 |---|---|---|
 | 次の目的で使用します | web サイトから構築された、すぐに使えるアプリを利用して、わずか数分でエクスペリエンスを検証できます。 | 所有しているリポジトリでアプリを構築します。 |
-| 提供する | アプリ名、web サイトのURL、AEMプログラム、データリージョン。 | 2つのリポジトリが[!DNL Cloud Manager]に追加され、アプリ名とデータ領域が追加されました。 |
+| 提供する | アプリ名、web サイトのURL、AEMのプログラムと環境、データリージョン。 | [!DNL Cloud Manager]に2つのリポジトリ、アプリ名、AEM環境、およびデータリージョンが追加されました。 その環境[&#128279;](/help/guides/permissions.md#own-repositories)で権限も必要です。 |
 | リポジトリ | Adobeが作成し、[!DNL GitHub]にホストします。 共同作業者を招待することができます。 | [!DNL GitHub]、[!DNL GitHub Enterprise]、[!DNL GitLab]、[!DNL Bitbucket]または[!DNL Azure DevOps]にリポジトリを作成しました。 |
 | アクション | Adobeは、web サイトを分析し、アクションを生成してレビューし、通常30 ～ 40分で自動的にステージングにアプリをデプロイします。 | アプリページからアクションの生成を開始するか、自分でアクションを作成してからレビューしてデプロイします。 |
 
 UIは、Playgroundをサンドボックス環境として説明します。実稼動web サイト、アプリケーション、および既存の設定は変更されません。 Playground アプリを自分のリポジトリに移行することは、まだ利用できません。 [自分のリポジトリへの移動](#move-to-your-own-repositories)を参照してください。
 
-## Playground アプリの作成 {#playground}
+## プレイグラウンドアプリを作成 {#playground}
 
 1. ようこそページで、**[!UICONTROL 遊び場で試す]**&#x200B;を選択します。 独自のリポジトリを持つアプリのページの&#x200B;**アプリ**&#x200B;の横にあるメニューから&#x200B;**[!UICONTROL Playground アプリの作成]**&#x200B;を選択することもできます。
 1. **[!UICONTROL LLM アプリ名]**&#x200B;を入力します。 ブランドまたはエクスペリエンスを識別する名前（*Frescopa Coffee*&#x200B;など）を使用します。
 1. ブランドの製品、サービス、または顧客タスク（例：`https://frescopa.coffee/`）を表す公開web サイトの&#x200B;**[!UICONTROL Web サイト URL]**&#x200B;を入力します。 プラットフォームはこのweb サイトを分析してアプリのアクションを生成します。 分析を許可されたweb サイトを使用します。
-1. 「**[!UICONTROL Web サイトを確認]**」を選択します。 プラットフォームは、生成時と同じようにweb サイトを開きます。これには1分かかる場合があります。 **[!UICONTROL Web サイトに到達したときに続行します。]** 表示されます。 チェックでWeb サイトにアクセスできないことが報告された場合は、アドレスを修正して、もう一度確認します。
-1. **[!UICONTROL 誰がこのアプリを管理できますか？]**&#x200B;で、AEM プログラムを選択します。 そのプログラムでAEM Developer ロールを持つユーザーは、アプリを作成してデプロイできます。 AEM プログラムは変更されません。
+1. **[!UICONTROL 誰がこのアプリを管理できますか？]**&#x200B;の下で、アプリが属する&#x200B;**[!UICONTROL AEM プログラム]**&#x200B;と&#x200B;**[!UICONTROL AEM環境]**&#x200B;を選択します。 AEMのプログラムと環境は変更されません。
 1. **[!UICONTROL Application Insights データ領域]**&#x200B;で、**[!UICONTROL 米国（米国）]**&#x200B;または&#x200B;**[!UICONTROL 欧州（EU）]**&#x200B;を選択します。
 1. 「**[!UICONTROL アプリを作成]**」を選択します。
 
-![LLM アプリの作成 – アプリ名、チェック済みのweb サイト URL、AEM プログラム、およびデータリージョンを使用したPlayground アプリの詳細。赤いアウトラインは、web サイト URLとチェック web サイトを示します](/help/assets/guide-infrastructure/playground-app-details.png)
+![LLM アプリを作成する – アプリ名、web サイト URL、選択したAEM プログラムおよびAEM環境（名前がマスクされています）、データリージョンを使用したPlayground アプリの詳細。赤いアウトラインマークこのアプリを管理できるのは誰ですか？](/help/assets/guide-infrastructure/playground-app-details.png)
 
 >[!IMPORTANT]
 >
->アプリの作成後に、AEM プログラムおよびApplication Insights データ領域を変更することはできません。 この領域によって、アプリのApplication Insights データの保存場所が決まります。
+>AEM プログラム、AEM環境、およびApplication Insights データリージョンは、アプリの作成後に変更できません。 この領域によって、アプリのApplication Insights データの保存場所が決まります。
 
 アプリを作成せずに終了するには、「**[!UICONTROL キャンセル]**」、「**[!UICONTROL 破棄]**」の順に選択します。
 
@@ -103,8 +102,8 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 
 ### 始める前に {#own-repositories-prerequisites}
 
-- アプリが属する[!DNL Cloud Manager] プログラムへのアクセス。
-- アクションハンドラー用とウィジェット用の2つのリポジトリ。 空のリポジトリは問題ありません。これには、作成されたREADMEとそのGit ホストのみを含むリポジトリが含まれます。
+- アプリが属するAEM環境でアプリを管理するための権限：その[!DNL Cloud Manager] プログラム、**開発者**&#x200B;の役割、[!DNL App Builder]の使用権限、および環境内の&#x200B;**AEM管理者** メンバーシップへのアクセス。 [&#x200B; アプリの作成と管理の権限](/help/guides/permissions.md)を参照してください。
+- 同じ[!DNL Cloud Manager] プログラム内の2つのリポジトリ （アクションハンドラー用とウィジェット用の1つ）。 空のリポジトリは問題ありません。これには、作成されたREADMEとそのGit ホストのみを含むリポジトリが含まれます。
 - 両方のリポジトリ [がプライベートリポジトリとしてCloud Manager](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-manager/content/managing-code/external-repositories)に追加され、所有権が検証され、ステータスは&#x200B;**準備完了**&#x200B;です。 [!DNL Cloud Manager]は書き込み可能である必要があります。読み取り専用アクセストークンだけでは不十分です。
 
 自分がホストしているリポジトリのみが一覧表示されます。 [!DNL Cloud Manager]でAdobeによってホストされているリポジトリはサポートされていません。
@@ -147,7 +146,7 @@ Adobeは、[!DNL GitHub]でPlayground アプリのリポジトリをホストし
 
    ![&#x200B; ウィジェットインフラストラクチャの設定 – ウィジェットリポジトリを手動で選択したウィジェットソース &#x200B;](/help/assets/guide-infrastructure/widget-source.png)
 
-2. **[!UICONTROL Cloud Manager プログラム]**&#x200B;で、ウィジェットリポジトリを含むプログラムを選択します。 アクションリポジトリのプログラムとは異なる場合があります。
+2. **[!UICONTROL Cloud Manager プログラム]**&#x200B;はアクションリポジトリのプログラムなので、変更できません。
 3. **[!UICONTROL Edge Delivery Services リポジトリ]**&#x200B;で、ウィジェットリポジトリを選択します。 アクションリポジトリは選択しないでください。
 4. 「**[!UICONTROL リポジトリを検証]**」を選択します。 検証を実行すると、AEMのボイラープレートを使用して空のリポジトリが初期化されます。 既存のリポジトリは、互換性のあるEDS プロジェクトである必要があります。
 
@@ -207,15 +206,18 @@ DA権限の設定について詳しくは、[権限とセキュリティ &#x200B
 ウィザードの最後の手順は&#x200B;**[!UICONTROL アプリの詳細]**&#x200B;です。
 
 1. **[!UICONTROL LLM アプリ名]**&#x200B;を入力します。 ブランドまたはエクスペリエンスを識別する名前（*Frescopa Coffee*&#x200B;など）を使用します。
-2. **[!UICONTROL 誰がこのアプリを管理できますか？]**&#x200B;の下に、アクションリポジトリのプログラムがウィザードに表示されます。 ここで変更することはできません。
-3. **[!UICONTROL Application Insights データ領域]**&#x200B;で、**[!UICONTROL 米国（米国）]**&#x200B;または&#x200B;**[!UICONTROL 欧州（EU）]**&#x200B;を選択します。
-4. 「**[!UICONTROL アプリを作成]**」を選択します。
+2. **[!UICONTROL このアプリを管理できるのは誰ですか？]**&#x200B;の下の&#x200B;**[!UICONTROL AEM プログラム]**&#x200B;は、アクションリポジトリのプログラムです。 ここで変更することはできません。
+3. **[!UICONTROL AEM環境]**&#x200B;で、アプリが属する環境を選択します。 このアプリは、この環境から権限を継承します。ユーザーは、この環境のオーサーまたはパブリッシュの&#x200B;**AEM Administrators** プロファイルの&#x200B;**[!UICONTROL Users]**&#x200B;にリストされている場合にアプリを管理でき、組織内にも&#x200B;**Developer**&#x200B;の役割と[!DNL App Builder]のアクセス権があります。 これらの要件を満たす環境のみが一覧表示されます。 [&#x200B; アプリの作成と管理の権限](/help/guides/permissions.md)を参照してください。
+4. **[!UICONTROL Application Insights データ領域]**&#x200B;で、**[!UICONTROL 米国（米国）]**&#x200B;または&#x200B;**[!UICONTROL 欧州（EU）]**&#x200B;を選択します。
+5. 「**[!UICONTROL アプリを作成]**」を選択します。
 
 >[!IMPORTANT]
 >
->アプリの作成後に、AEM プログラムおよびApplication Insights データ領域を変更することはできません。 この領域によって、アプリのApplication Insights データの保存場所が決まります。
+>AEM プログラム、AEM環境、およびApplication Insights データリージョンは、アプリの作成後に変更できません。 この領域によって、アプリのApplication Insights データの保存場所が決まります。
 
-利用できるAEM プログラムがない場合は、管理者にアクセス権を依頼します。 プログラムの読み込みに失敗した場合は、「**[!UICONTROL プログラムの読み込みを再試行]**」を選択します。
+アプリをリンクしても、AEM プログラムや環境の内容は変わりません。
+
+利用できるAEM プログラムがない場合は、管理者にアクセス権を依頼します。 プログラムの読み込みに失敗した場合は、「**[!UICONTROL プログラムの読み込みを再試行]**」を選択します。 対象となる環境がない場合は、[&#x200B; アプリの作成と管理の権限](/help/guides/permissions.md#own-repositories)に記載されているアクセス権が欠落していることを管理者に確認してください。
 
 ウィザードは、作成後にアプリページを開きます。 アプリを作成すると、**not**&#x200B;がアクションの生成を開始します。アプリ ページから開始します。
 

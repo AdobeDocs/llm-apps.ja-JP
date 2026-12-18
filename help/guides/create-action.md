@@ -1,9 +1,9 @@
 ---
 title: アクションをゼロから作成
 description: Adobe LLM アプリでアクションを定義し、AI コーディングアシスタントまたは手作業でハンドラーとEDS ウィジェットを構築し、テストしてデプロイします。
-source-git-commit: a01299ed1498ad865a87dffed1d956e049a76586
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '2431'
+source-wordcount: '2453'
 ht-degree: 0%
 ---
 
@@ -29,6 +29,7 @@ ht-degree: 0%
 
 - LLM アプリ。
 - アプリのハンドラーとEDS リポジトリへのアクセス。 Playground アプリの場合、[自分を共同作業者として招待](/help/guides/create-app.md#playground-repository-access)。
+- 独自のリポジトリを持つアプリの場合、[&#x200B; アプリを変更する権限](/help/guides/permissions.md#own-repositories)。 アプリに&#x200B;**[!UICONTROL 読み取り専用]**&#x200B;と表示されている場合は、[読み取り専用アプリ &#x200B;](/help/guides/permissions.md#read-only)を参照してください。
 
 ## アクションの組み合わせ
 
@@ -566,7 +567,7 @@ Widget URL:
 https://main--<repo>--<owner>.aem.page/eds-widgets/search-products-demo
 ```
 
-EDS サイトがページを提供するオリジンを使用します。 EDS サイト名は、GitHub リポジトリおよび所有者の名前とは異なる場合があります。 そのオリジンを&#x200B;**[!UICONTROL CSP設定]**&#x200B;接続ドメインとリソースドメイン、およびウィジェットが読み込まれるその他のオリジンに追加します。 **[!UICONTROL 変更を保存]**&#x200B;を選択します。
+EDS サイトがページを提供するオリジンを使用します。 EDS サイト名は、GitHub リポジトリおよび所有者の名前とは異なる場合があります。 そのオリジンを&#x200B;**[!UICONTROL CSP設定]**&#x200B;接続ドメインとリソースドメイン、およびウィジェットが読み込まれるその他のオリジンに追加します。 Select **[!UICONTROL 変更を保存]**。
 
 保存されたウィジェット設定は、次のデプロイメントで有効になります。
 

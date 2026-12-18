@@ -1,13 +1,13 @@
 ---
-source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '2435'
+source-wordcount: '2517'
 ht-degree: 2%
 ---
 # スクリーンショットマニフェスト
 
 を使用したブラウザー自動化でこれらの状態をキャプチャ
-[screenshots.md](screenshots.md)。 記事に関連するチェックポイントを選択します。
+[screenshots.md](screenshots.md)。 記事に関連するチェックポイントをSelectします。
 このマニフェストは、リソースの作成、生成、承認、または
 展開：
 
@@ -24,7 +24,7 @@ ht-degree: 2%
 | ファイル名 | 状態と便利なコンテキスト | 提案された代替テキスト |
 |---|---|---|
 | `create-options.png` | **LLM アプリを作成**&#x200B;および&#x200B;**遊び場**&#x200B;とそのキャプションを使用したウェルカムページヘッダー。マスクされた挨拶、両方のボタンのコールアウト | ウェルカムページ - LLM アプリを作成し、Playgroundで試す |
-| `playground-app-details.png` | 遊び場&#x200B;**アプリの詳細** ダイアログ：フィクスチャ名、公開Web サイト、**Web サイトに到達しました。**、プログラムが選択されていません。Web サイトのURLとWeb サイトを確認してください。 後で破棄 | チェックしたweb サイト URLを使用したLLM アプリ - Playground アプリの詳細の作成 |
+| `playground-app-details.png` | Playground **アプリの詳細** ダイアログ：フィクスチャ名、公開web サイト、選択されたAEM プログラムおよびAEM環境（値がマスクされています）、およびマネージャーノート。このアプリを管理できるのは&#x200B;**誰ですか？**。 後で破棄 | AEM プログラムと環境を使用したLLM アプリ - Playground アプリの詳細の作成 |
 | `playground-home.png` | セットアップ後のプレイグラウンドアプリページ：起動パス、テスト環境、生成されたアクションカード、デプロイ。 テスト環境のURL マスク、URLのコピー、アクションの管理、デプロイのコールアウト | Playground アプリページ – リンクのテスト、生成アクション、デプロイ |
 | `playground-repository-access.png` | 設定/一般：リポジトリ（名前がマスクされています）と、招待行がアウトライン化されたリポジトリアクセス。招待は送信されません | アプリ設定 – リポジトリアクセス |
 | `action-repository.png` | Cloud Manager プログラムとリポジトリが選択されました。**リポジトリが検証されました** （ウィザードヘッダーが切り抜かれました） | アクションインフラストラクチャの設定 – Cloud Manager プログラムとリポジトリが選択されました |
@@ -32,7 +32,12 @@ ht-degree: 2%
 | `widget-repository.png` | GitHub以外のウィジェットリポジトリが検証されました。**Edge Delivery Services サイト**&#x200B;注 | ウィジェットインフラストラクチャの設定 – ウィジェットリポジトリが検証され、そのリンクされたEDS サイトが表示される |
 | `settings-repositories.png` | Settings > Repository （Cloud Managerのリポジトリカードとリンクされたサイトの両方を含む） | アプリ設定 – リポジトリセクション |
 
-`create-options.png`、`playground-app-details.png`、`playground-home.png`の最後のキャプチャ
+`playground-app-details.png`の最後のキャプチャ：2026-12-18、Stage Unified内のローカル UI （`main` at 9c1ccb1）
+破棄された未保存のウィザードのシェル、Frescopaの治具値。 次のユーザーも使用
+`/help/guides/permissions.md`. 本番環境ではまだ検証されていません。 **Web サイトの確認** コントロールが削除されました
+UI （b3c3251）から読み込まれ、ドキュメント化されなくなりました。
+
+`create-options.png`、`playground-home.png`および最後のキャプチャ
 `playground-repository-access.png`: 2026-11-26、Stage Unified内のローカル UI （`main` at cd2e7ba）
 シェル （`experience-stage.adobe.com`）、Frescopa Playground フィクスチャ アプリ。 本番環境ではまだ検証されていません。
 キャプチャなし：Playground設定の進行状況ページ（アプリの作成が必要）と独自のリポジトリ
@@ -153,7 +158,7 @@ UIに、デプロイされたランタイムまたは現在のランタイムと
 | `thread-entrypoint-open.png` | 会話の横に表示されたホームダッシュボード | ChatGPT会話の横に表示されたホームダッシュボード |
 | `file-entrypoint.png` | .csvを含む未保存のファイルのエントリポイント | ファイルのエントリポイント - CSV ファイル用のカスタムビューアを提供 |
 | `entrypoint-icon.png` | アクションの選択されたエントリポイントで共有されている未保存のオプション アイコン URL | エントリポイントアイコン – オプションの共有アクションアイコンを設定します |
-| `display-settings.png` | モデル起動の環境設定、サポートされるリソースモード、ホストのデフォルトでの初期表示 | 表示モード – デフォルトでのリソースおよびモデル起動の環境設定 |
+| `display-settings.png` | サポートされているリソース表示モード （インライン、フルスクリーン）と&#x200B;**初期表示** （ホストのデフォルト）、両方のコールアウト）。 保存されていない&#x200B;**新しいアクションを作成** ダイアログ（ローカル UI `main`、9c1ccb1、ステージング統合シェル）から最後にキャプチャされた2026-12-18、後でキャンセル | 表示モード – サポートされるモードと初期表示のデフォルト設定 |
 | `composer-mentions.png` | 「メンションを検索」トグルボタンをオンにしたテキストのみのアクション | 検索メンション – コンポーザーのメンションが有効 |
 | `composer-mentions-query.png` | オプションの文字列クエリ入力を使用した検索メンションアクションの詳細 | 検索メンション – オプションの文字列入力（queryという名前） |
 | `composer-mentions-conflict.png` | 既存のプロバイダーの名前を付けるメンションの無効化トグルと警告 | 検索メンションは既にプロバイダーになっているため、コンポーザーのメンションは使用できません |

@@ -1,9 +1,9 @@
 ---
 title: Adobe AnalyticsとCustomer Journey Analyticsの設定
 description: Adobe Experience Platform データストリームを通じて、Adobe LLM Apps イベントを独自のAdobe Analytics レポートスイートとCustomer Journey Analytics データビューに転送します。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '2976'
+source-wordcount: '3006'
 ht-degree: 3%
 ---
 
@@ -45,6 +45,7 @@ ht-degree: 3%
 
 - **サポートされているランタイムとSDK。** ハンドラーリポジトリでは、`@adobe/llm-apps-runtime` 1.2.0以降を使用する必要があります。 EDS ウィジェットの場合は、LLM Apps SDK 0.1.13以降を使用します。 Analyticsを有効にする前に、古いアプリを最新のランタイムおよびSDKに更新するには、[既存のアプリをアップグレード &#x200B;](/help/guides/upgrade-existing-app.md)します。 これらの要件を満たすアプリは、アップグレードは必要ありません。
 - **エージェント型フィールドグループ。** エージェンティック情報と会話イベントのフィールドグループに対して、組織を有効にする必要があります。 スキーマにフィールドグループを追加しても、これらのフィールドグループが表示されない場合は、Adobeのアカウントチームにお問い合わせください。 [会話インサイトの実装](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/conversation-insights/implement#schema-and-datasets)を参照してください。 アクション呼び出しは、[!DNL Experience Platform]のBetaにあるAgentic Informationの`agenticExperience.tools` フィールドに記録されます。
+- **アプリを変更する権限。** 独自のリポジトリを持つアプリの場合、Analytics設定を保存してデプロイすると、アプリが変更されます。 [&#x200B; アプリの作成と管理の権限](/help/guides/permissions.md#own-repositories)を参照してください。
 - サンドボックスにID名前空間、スキーマ、データセット、データストリームを作成するための&#x200B;**[!DNL Experience Platform]権限**。
 - **[!DNL Adobe Analytics]の場合：**&#x200B;権限で、レポートスイートと処理ルールを管理します。 製品管理者は、デフォルトで両方を持っています。
 - **[!DNL Customer Journey Analytics]の場合：**&#x200B;製品管理者アクセスで、接続とデータビューを作成できます。
@@ -230,7 +231,7 @@ Adobe Analytics ExperienceEvent フィールドグループは必要ありませ
 >保存すると、データストリームはアプリ設定で読み取り専用になります。 変更またはAnalyticsをオフにするには、LLM アプリチームにお問い合わせください。 保存する前に、データストリーム IDを確認してください。 データストリーム自体のレポートスイートとデータセットは、引き続き変更できます。
 
 1. アプリを開き、左側のナビゲーションで「**[!UICONTROL 設定]**」を選択します。
-2. 「**[!UICONTROL Analytics]**」タブを選択します。
+2. 「**[!UICONTROL Analytics]**」タブにSelectを追加します。
 3. **[!UICONTROL Analyticsを有効にする]**&#x200B;をオンにします。
 4. **[!UICONTROL データストリーム ID]**&#x200B;で、[手順5](#datastream)からIDを貼り付けます。
 5. **[!UICONTROL 要件]**&#x200B;で、**[!UICONTROL 詳細を表示]**&#x200B;を選択し、アプリが各要件を満たしていることを確認します。

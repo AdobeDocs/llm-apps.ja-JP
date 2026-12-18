@@ -1,9 +1,9 @@
 ---
 title: Adobe LLM アプリの概要
 description: Adobe LLM アプリとは何か、どのように機能するのか、アプリの構築を開始する方法について説明します。
-source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
+source-git-commit: fbc1bfee7703e26ab739e08d214846d562bee95d
 workflow-type: tm+mt
-source-wordcount: '631'
+source-wordcount: '693'
 ht-degree: 1%
 ---
 
@@ -11,7 +11,13 @@ ht-degree: 1%
 
 ## [!DNL Adobe LLM Apps]とは
 
+>[!NOTE]
+>
+>Adobe LLM アプリは、AEM as a Cloud ServiceおよびAEM 6.5 AMSのすべてのユーザーが利用できます。
+
 [!DNL Adobe LLM Apps]では、[!DNL ChatGPT]や[!DNL Claude]などのサポート対象AI アシスタント内で、製品の検索、可用性チェック、サービス予約などの便利なアクションを提供できます。
+
+**このガイドでは、** [!DNL LLM Apps]の機能、アプリの背後にある主な概念、最初のアプリの構築を開始する方法について説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504876/?captions=jpn&learn=on&enablevpops)
 
@@ -73,9 +79,11 @@ LLM プラットフォームがアクションを呼び出したときに実行�
 
 アプリを構築するには、次の3つのステップを踏みます。
 
-1. [&#x200B; アプリを作成](/help/guides/create-app.md)。 「**[!UICONTROL Playgroundで試す]**」を選択して、web サイトから作成されたテスト用アプリを取得するか、**[!UICONTROL 独自のリポジトリを[!DNL Cloud Manager]に追加して使用するLLM アプリ]**&#x200B;を作成します。
+1. [&#x200B; アプリを作成](/help/guides/create-app.md)。 Select **[!UICONTROL Playground]**&#x200B;で試して、web サイトから作成されたテスト用アプリを入手するか、**[!UICONTROL 独自のリポジトリを使用して[!DNL Cloud Manager]に追加したLLM アプリ]**&#x200B;を作成します。
 2. [&#x200B; アクションを作成](/help/guides/creating-actions.md)。 Playground アプリは、アクションを生成、レビュー、およびステージングに自動的にデプロイします。 独自のリポジトリを持つアプリの場合、プラットフォームでweb サイトを分析してアクションを生成するか、自分で作成します。
 3. [&#x200B; アプリをデプロイしてテスト &#x200B;](/help/guides/deploy-your-app.md)。 生成された作業を確認し、ステージにデプロイし、サポートされているLLM プラットフォームでテストします。
+
+独自のリポジトリを使用してアプリを作成または変更するには、特定の[!DNL Cloud Manager]、Admin ConsoleおよびAEM権限が必要です。[&#x200B; アプリを作成および管理するための権限](/help/guides/permissions.md)を参照してください。
 
 自動生成は、サンプルの動作を最初に示します。 このアプリを顧客が利用できるようにするには、[&#x200B; ハンドラーをシステムに接続](/help/guides/customize-handler.md)し、[&#x200B; ウィジェットをカスタマイズ &#x200B;](/help/guides/widgets.md)します。
 

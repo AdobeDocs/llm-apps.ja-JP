@@ -1,9 +1,9 @@
 ---
 title: ChatGPT プラグインとしてLLM アプリをテストする
 description: Adobe LLM Apps MCP サーバーのURLからChatGPT プラグインを作成し、会話でテストします。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '641'
+source-wordcount: '642'
 ht-degree: 0%
 ---
 
@@ -36,7 +36,7 @@ ht-degree: 0%
 ## プラグインの作成
 
 1. [chatgpt.com/plugins](https://chatgpt.com/plugins)を開きます。
-2. **+**&#x200B;を選択してから、**[!UICONTROL カスタム MCP サーバー]**&#x200B;を追加します。
+2. Select **[!UICONTROL Add]**、カスタム MCP サーバー&#x200B;**を追加します。**
 3. 接続を設定します。
    - **[!UICONTROL Name]** — プラグイン名。
    - **[!UICONTROL 説明]** — オプション。
@@ -47,8 +47,8 @@ ht-degree: 0%
    >
    >エンドユーザー認証を有効にしている場合は、すべてのアクションが&#x200B;**[!UICONTROL 必須]**&#x200B;に設定されている場合は&#x200B;**[!UICONTROL OAuth]**&#x200B;を選択し、パブリック アクションと保護アクションの組み合わせで&#x200B;**[!UICONTROL 混在]**&#x200B;を選択します。これらのオプションが提供されます。 [独自のID プロバイダーでエンドユーザーを認証する](/help/guides/authentication.md)を参照してください。
 
-4. 「**[!UICONTROL I understand and want to continue]**」を選択します。
-5. 「**[!UICONTROL プラグインとして作成]**」を選択します。
+4. Select **[!UICONTROL 理解し、続けたいと思います]**。
+5. Select **[!UICONTROL プラグインとして作成]**。
 6. 検出されたツールとメタデータを確認し、生成されたプラグインをインストールまたは接続します。 アプリに必要な場合は、ログインを完了してください。
 
 OpenAIは設定UIを所有し、そのレイアウトはアカウントによって異なります。 表示されるラベルが異なる場合は、現在の[接続手順](https://developers.openai.com/plugins/deploy/connect-chatgpt)に従います。

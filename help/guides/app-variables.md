@@ -1,9 +1,9 @@
 ---
 title: アプリの変数とシークレットの設定
 description: Adobe LLM アプリケーションアプリに環境固有の変数を追加し、アクションハンドラーでそれらを読み取り、デプロイし、一般的な問題のトラブルシューティングを行います。
-source-git-commit: 9b2ec369baba5d533088d2dd4adefcb80f5c9727
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '1184'
+source-wordcount: '1216'
 ht-degree: 1%
 ---
 
@@ -27,6 +27,7 @@ ht-degree: 1%
 
 次のものが必要です。
 
+- **アプリを変更する権限。** 独自のリポジトリを持つアプリの場合、アプリに&#x200B;**[!UICONTROL 読み取り専用]**&#x200B;と表示されている場合、変数を追加、更新、または削除することはできません。 [&#x200B; アプリの作成と管理の権限](/help/guides/permissions.md#read-only)を参照してください。
 - **アプリのハンドラーリポジトリ**&#x200B;にアクセスして、変数を読み取る必要があるハンドラーを更新します。
 - そのリポジトリ内の&#x200B;**`@adobe/llm-apps-runtime`1.1.0以降**。 以下のヘルパーを使用する前に、バージョンを確認してください。
 
@@ -122,7 +123,7 @@ module.exports = async ({ name = 'there' } = {}, extra) => {
 
 ### 変数の更新 {#update-or-delete}
 
-1. 変数の行の編集コントロールを選択します。
+1. Select変数の行の編集コントロール。
 2. 変数の&#x200B;**[!UICONTROL 現在の値]**&#x200B;を確認し、**[!UICONTROL 新しい値]**&#x200B;を入力します。
 
    ![Update GREETING_PREFIX – 値をGood dayからHowdy](/help/assets/guide-app-variables/update-variable-dialog.png)に変更します
@@ -135,7 +136,7 @@ module.exports = async ({ name = 'there' } = {}, extra) => {
 ### 変数の削除 {#delete-a-variable}
 
 1. アクションに引き続き変数が必要かどうかを確認します。 必要に応じて、ハンドラー&#x200B;**first**&#x200B;を更新してプッシュします。
-2. 変数の行の削除コントロールを選択します。 複数のエントリを削除するには、チェックボックスを選択し、**[!UICONTROL 削除]**&#x200B;を選択します。
+2. Select変数の行のdelete コントロール。 複数のエントリを削除するには、チェックボックスを選択し、**[!UICONTROL 削除]**&#x200B;を選択します。
 3. 確認ダイアログで名前を確認し、**[!UICONTROL 削除]**&#x200B;を選択します。
 
    ![GREETING_PREFIXを削除 – パーマネント削除を確認](/help/assets/guide-app-variables/delete-variable-dialog.png)

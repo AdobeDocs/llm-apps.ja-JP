@@ -2,9 +2,9 @@
 title: 独自のEdge Delivery Services プロジェクトを持ち込む
 description: 既存のAdobe Edge Delivery Services プロジェクトをAdobe LLM Apps アクションに接続します。
 hidefromtoc: true
-source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '901'
+source-wordcount: '926'
 ht-degree: 2%
 ---
 
@@ -28,6 +28,7 @@ ht-degree: 2%
 - そのリポジトリに依存関係を追加し、ブロックを作成する権限。
 - EDS サイトの応答ヘッダーを設定する権限。
 - `structuredContent`を返すハンドラーを含む[!DNL LLM Apps]のアクション。
+- 独自のリポジトリを持つアプリの場合、[&#x200B; アプリを変更する権限](/help/guides/permissions.md#own-repositories)。 アプリに&#x200B;**[!UICONTROL 読み取り専用]**&#x200B;と表示されている場合は、[読み取り専用アプリ &#x200B;](/help/guides/permissions.md#read-only)を参照してください。
 
 既存のリポジトリをリンクすると、プラットフォームは`scripts/aem.js`、`blocks/`、`styles/styles.css`、`head.html`をチェックします。 埋め込みでは、`scripts/scripts.js`も読み込まれ、書き出された`decorateMain`関数を呼び出してブロックを準備します。 EDSのブロック読み込み契約を維持します。 必要なファイルだけでは、高度にカスタマイズされたプロジェクトが正しくレンダリングされることを確認できません。
 
@@ -148,7 +149,7 @@ EDS設定の詳細については、[設定サービス &#x200B;](https://aem.li
 
 ## アクションの設定
 
-[!DNL LLM Apps]でアクションを開き、**[!UICONTROL LLM ウィジェットの詳細]**&#x200B;を選択します。 **[!UICONTROL ウィジェット情報]**&#x200B;で、**[!UICONTROL ウィジェットタイプ]**&#x200B;を&#x200B;**[!UICONTROL EDS]**&#x200B;に設定し、**[!UICONTROL テンプレート URL]**&#x200B;を展開します。
+[!DNL LLM Apps]でアクションを開き、**[!UICONTROL LLM ウィジェットの詳細]**&#x200B;を選択します。 **[!UICONTROL Widget information]**&#x200B;で、**[!UICONTROL Widget type]**&#x200B;を&#x200B;**[!UICONTROL Edge Delivery Services ブロック]**&#x200B;に設定し、**[!UICONTROL テンプレート URL]**&#x200B;を展開します。
 
 次を入力 :
 
@@ -166,7 +167,7 @@ EDS設定の詳細については、[設定サービス &#x200B;](https://aem.li
 
 上記で確認した作業用サイトのオリジンとページに例を置き換えます。 最小権限を使用して、CSP ドメインとブラウザー権限を設定します。 EDS オリジンは、ページフラグメントの取得などの接続と、ブロックスクリプトやスタイルなどのリソースの両方に対して許可されている必要があります。 ウィジェットで必要な場合にのみ、他のオリジンを追加します。
 
-「**[!UICONTROL 変更を保存]**」を選択してから、テスト中の環境に再デプロイします。 保存されたウィジェット設定は、デプロイメントするまで、実行中のMCP サーバーを更新しません。
+Select **[!UICONTROL 変更を保存]**&#x200B;してから、テスト中の環境に再デプロイします。 保存されたウィジェット設定は、デプロイメントするまで、実行中のMCP サーバーを更新しません。
 
 フィールド定義については、[&#x200B; アクションとウィジェットフィールド &#x200B;](/help/reference/reference-docs.md)を参照してください。
 

@@ -1,9 +1,9 @@
 ---
 title: 既存アプリのアップグレード
 description: Adobe AnalyticsまたはCustomer Journey Analyticsを有効にする前に、古いAdobe LLM アプリのランタイムとEDS SDKを更新します。
-source-git-commit: 2dcff804a95a6efba55312810e0b5744df882a00
+source-git-commit: 7f5f2947430cd0ae50fe18d827b1fbd7a0efaa84
 workflow-type: tm+mt
-source-wordcount: '806'
+source-wordcount: '831'
 ht-degree: 0%
 ---
 
@@ -20,6 +20,8 @@ ht-degree: 0%
 ## 始める前に {#before-you-begin}
 
 ハンドラーリポジトリーにアクセスする必要があります。また、EDS ウィジェットを持つアプリの場合は、アプリにリンクされたEDS リポジトリーにアクセスする必要があります。 Playground アプリの場合、更新を行う前に[自分を共同作業者](/help/guides/create-app.md#playground-repository-access)として招待します。 [Playground リポジトリでの作業](/help/guides/create-app.md#playground-repository-access)を参照してください。
+
+独自のリポジトリを使用してアプリを再デプロイするには、[&#x200B; アプリを変更する権限](/help/guides/permissions.md#own-repositories)が必要です。 アプリに&#x200B;**[!UICONTROL 読み取り専用]**&#x200B;と表示されている場合は、[読み取り専用アプリ &#x200B;](/help/guides/permissions.md#read-only)を参照してください。
 
 別のアプリを作成する必要はありません。 サポートされているバージョン以下のコンポーネントのみを更新します。 [analyticsの設定要件](/help/guides/analytics-setup.md#setup-checklist)を満たす既存のAdobe設定を再利用できます。
 
